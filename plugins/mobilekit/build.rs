@@ -10,6 +10,8 @@ const COMMANDS: &[&str] = &[
     "set_audio_mode",
     "check_permissions",
     "request_permissions",
+    "register_listener",
+    "remove_listener",
 ];
 
 fn main() {

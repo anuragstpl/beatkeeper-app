@@ -12,6 +12,8 @@ Everything the app's screens need from the native side
 - `allow-set-audio-mode`
 - `allow-check-permissions`
 - `allow-request-permissions`
+- `allow-register-listener`
+- `allow-remove-listener`
 
 ## Permission Table
 
@@ -122,6 +124,58 @@ Enables the keep_awake command without any pre-configured scope.
 <td>
 
 Denies the keep_awake command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:allow-register-listener`
+
+</td>
+<td>
+
+Enables the register_listener command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:deny-register-listener`
+
+</td>
+<td>
+
+Denies the register_listener command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:allow-remove-listener`
+
+</td>
+<td>
+
+Enables the remove_listener command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:deny-remove-listener`
+
+</td>
+<td>
+
+Denies the remove_listener command without any pre-configured scope.
 
 </td>
 </tr>

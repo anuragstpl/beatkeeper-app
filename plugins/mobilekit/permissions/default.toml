@@ -9,4 +9,6 @@ permissions = [
   "allow-set-audio-mode",
   "allow-check-permissions",
   "allow-request-permissions",
+  "allow-register-listener",
+  "allow-remove-listener",
 ]
