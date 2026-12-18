@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+<rect width="1024" height="500" fill="#121317"/>
+<path d="M698.9 368.1A150 150 0 1 1 911.1 368.1" fill="none" stroke="#2C2F38" stroke-width="46" stroke-linecap="round"/>
+<path d="M698.9 368.1A150 150 0 0 1 891.0 139.1" fill="none" stroke="#FF5A1F" stroke-width="46" stroke-linecap="round"/>
+<circle cx="891.0" cy="139.1" r="35" fill="#FFFFFF"/><circle cx="891.0" cy="139.1" r="15" fill="#121317"/>
+<text x="805" y="294" text-anchor="middle" font-family="Space Grotesk Light" font-weight="700" font-size="96" fill="#FFFFFF" letter-spacing="-4">120</text>
+<text x="70" y="196" font-family="Space Grotesk Light" font-size="86" font-weight="700" fill="#FFFFFF" letter-spacing="-3">Beatkeeper</text>
+<text x="73" y="254" font-family="Space Grotesk Light" font-size="38" font-weight="500" fill="#FF5A1F">Metronome &amp; Tuner</text>
+<text x="74" y="326" font-family="Inter" font-size="26" font-weight="500" fill="#B9BDC6">Keeps perfect time. Even with the screen off.</text>
+<circle cx="90" cy="396" r="14" fill="#FF5A1F"/>
+<g fill="none" stroke="#5B606B" stroke-width="4"><circle cx="134" cy="396" r="12"/><circle cx="174" cy="396" r="12"/><circle cx="214" cy="396" r="12"/></g>
+</svg>
