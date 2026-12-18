@@ -8,9 +8,9 @@
   <array>
     <string>audio</string>
   </array>
-  <!-- Google's sample AdMob app ID. Replace with your own before release. -->
+  <!-- AdMob app ID for Beatkeeper (iOS) -->
   <key>GADApplicationIdentifier</key>
-  <string>ca-app-pub-3940256099942544~1458002511</string>
+  <string>ca-app-pub-8720815874378650~1609215548</string>
   <key>SKAdNetworkItems</key>
   <array>
     <dict>

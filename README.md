@@ -31,9 +31,19 @@ npm run ios:init              # once, on a Mac: Xcode project + Google ads SDK (
 npm run tauri ios dev         # needs a Mac with Xcode
 ```
 
-## Before publishing
+## Ads
 
-- Replace Google's sample AdMob IDs with your own: app ID in
-  `src-tauri/gen/android/app/src/main/AndroidManifest.xml` and `src-tauri/Info.ios.plist`,
-  banner unit IDs in `src/ads.ts`.
-- Release builds need a signing key (Android) and an Apple developer account (iOS).
+Live AdMob IDs (account `pub-8720815874378650`) are in `src/ads.ts`,
+`src-tauri/gen/android/app/src/main/AndroidManifest.xml` and `src-tauri/Info.ios.plist`.
+Debug builds always request Google's test units.
+
+## Releasing on Google Play
+
+1. Bump `version` in `package.json` and `src-tauri/tauri.conf.json`.
+2. Run the **Release build** workflow (Actions tab), or push a `v*` tag. It puts the
+   unsigned bundle on the `release-artifacts` branch.
+3. Sign it with the upload key (kept outside the repo):
+   `jarsigner -keystore beatkeeper-upload.jks beatkeeper-X-unsigned.aab upload`
+4. Upload the signed `.aab` in Play Console.
+
+Privacy policy: [PRIVACY.md](PRIVACY.md).

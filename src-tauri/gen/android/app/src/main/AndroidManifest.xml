@@ -21,11 +21,11 @@
             </intent-filter>
         </activity>
 
-        <!-- AdMob app ID. This is Google's sample ID, safe for testing; replace it with
-             your own (AdMob > Apps > App settings) before publishing. -->
+        <!-- AdMob app ID for Beatkeeper (Android). Debug builds still request
+             Google's test ad units, see src/ads.ts. -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" />
+            android:value="ca-app-pub-8720815874378650~5360437495" />
 
         <provider
           android:name="androidx.core.content.FileProvider"
