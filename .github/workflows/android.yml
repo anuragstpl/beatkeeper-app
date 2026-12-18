@@ -10,6 +10,9 @@ concurrency:
   group: android-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: write
+
 jobs:
   apk:
     name: Test engine and build APK
@@ -49,8 +52,25 @@ jobs:
       - name: Build APK (arm64, debug-signed, installs on any phone)
         run: npm run tauri android build -- --debug --apk --target aarch64
 
+      - name: Name the APK
+        run: cp "$(find src-tauri/gen/android/app/build/outputs/apk -name '*.apk' | head -1)" beatkeeper-test-arm64.apk
+
       - uses: actions/upload-artifact@v4
         with:
           name: beatkeeper-android-arm64-debug
-          path: src-tauri/gen/android/app/build/outputs/apk/**/*.apk
+          path: beatkeeper-test-arm64.apk
           if-no-files-found: error
+
+      - name: Put the test APK on the Releases page
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: test-build
+          name: Test build (latest main)
+          prerelease: true
+          make_latest: false
+          files: beatkeeper-test-arm64.apk
+          body: |
+            Debug build of the latest commit on main, with Google's test ads.
+            Open this page on an Android phone (64-bit, Android 8+), download
+            beatkeeper-test-arm64.apk and allow installing from your browser.
