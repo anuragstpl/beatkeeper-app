@@ -1,0 +1,12 @@
+[default]
+description = "Everything the app's screens need from the native side"
+permissions = [
+  "allow-show-banner",
+  "allow-hide-banner",
+  "allow-get-layout",
+  "allow-set-system-bars",
+  "allow-keep-awake",
+  "allow-set-audio-mode",
+  "allow-check-permissions",
+  "allow-request-permissions",
+]
