@@ -6,7 +6,7 @@ name: Release build
 on:
   workflow_dispatch:
   push:
-    tags: ["v*"]
+    branches: [release]
 
 permissions:
   contents: write

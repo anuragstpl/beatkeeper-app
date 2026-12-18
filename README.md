@@ -40,7 +40,8 @@ Debug builds always request Google's test units.
 ## Releasing on Google Play
 
 1. Bump `version` in `package.json` and `src-tauri/tauri.conf.json`.
-2. Run the **Release build** workflow (Actions tab), or push a `v*` tag. It puts the
+2. Run the **Release build** workflow (Actions tab), or push `main` to the `release`
+   branch. It puts the
    unsigned bundle on the `release-artifacts` branch.
 3. Sign it with the upload key (kept outside the repo):
    `jarsigner -keystore beatkeeper-upload.jks beatkeeper-X-unsigned.aab upload`
