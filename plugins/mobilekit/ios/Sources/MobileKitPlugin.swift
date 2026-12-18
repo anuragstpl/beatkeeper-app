@@ -1,5 +1,4 @@
 import AVFoundation
-import GoogleMobileAds
 import SwiftRs
 import Tauri
 import UIKit
@@ -34,10 +33,14 @@ struct Layout: Encodable {
 
 /// Native helpers for the app's web screens: AdMob bottom banner, safe-area
 /// layout, keep-awake, audio session and microphone permission.
+///
+/// Google's ads SDK ships as a binary xcframework, which only the app target can
+/// link, so the banner itself lives in the app (`src-tauri/ios-native`, class
+/// `AppBannerProvider`) and this plugin calls it through the Objective-C runtime.
 class MobileKitPlugin: Plugin {
   weak var webView: WKWebView?
-  var banner: BannerView?
-  var adsStarted = false
+  var bannerHeight: Double = 0
+  var bannerShown = false
 
   @objc public override func load(webview: WKWebView) {
     self.webView = webview
@@ -45,15 +48,18 @@ class MobileKitPlugin: Plugin {
 
   private func layout() -> Layout {
     let insets = webView?.window?.safeAreaInsets ?? .zero
-    let showing = banner != nil && banner?.isHidden == false
     return Layout(
       top: Double(insets.top),
       bottom: Double(insets.bottom),
-      banner: showing ? Double(banner?.bounds.height ?? 0) : 0)
+      banner: bannerShown ? bannerHeight : 0)
   }
 
   private func sendLayout() {
     try? trigger("layout", data: layout())
+  }
+
+  private func bannerProvider() -> AnyObject? {
+    return NSClassFromString("AppBannerProvider")
   }
 
   @objc public func getLayout(_ invoke: Invoke) {
@@ -67,29 +73,19 @@ class MobileKitPlugin: Plugin {
         invoke.reject("The app view is not ready yet")
         return
       }
-      if !self.adsStarted {
-        MobileAds.shared.start(completionHandler: nil)
-        self.adsStarted = true
+      guard let provider = self.bannerProvider() else {
+        invoke.reject("Ads are not set up in this build (run scripts/ios-add-admob.rb)")
+        return
       }
-      if self.banner == nil {
-        let width = host.frame.inset(by: host.safeAreaInsets).width
-        let view = BannerView(adSize: currentOrientationAnchoredAdaptiveBanner(width: width))
-        view.adUnitID = args.adUnitId
-        view.rootViewController = self.manager.viewController
-        view.translatesAutoresizingMaskIntoConstraints = false
-        host.addSubview(view)
-        NSLayoutConstraint.activate([
-          view.bottomAnchor.constraint(equalTo: host.safeAreaLayoutGuide.bottomAnchor),
-          view.centerXAnchor.constraint(equalTo: host.centerXAnchor),
-        ])
-        view.load(Request())
-        self.banner = view
-      }
-      if let hex = args.background, let color = UIColor(hex: hex) {
-        self.banner?.backgroundColor = color
-      }
-      self.banner?.isHidden = false
-      host.layoutIfNeeded()
+      let options = NSMutableDictionary()
+      options["adUnitId"] = args.adUnitId
+      options["host"] = host
+      if let vc = self.manager.viewController { options["root"] = vc }
+      if let hex = args.background, let color = UIColor(hex: hex) { options["background"] = color }
+      let result = provider.perform(NSSelectorFromString("show:"), with: options)
+      let height = (result?.takeUnretainedValue() as? NSNumber)?.doubleValue ?? 0
+      self.bannerHeight = height
+      self.bannerShown = height > 0
       self.sendLayout()
       invoke.resolve(self.layout())
     }
@@ -97,7 +93,8 @@ class MobileKitPlugin: Plugin {
 
   @objc public func hideBanner(_ invoke: Invoke) {
     DispatchQueue.main.async {
-      self.banner?.isHidden = true
+      _ = self.bannerProvider()?.perform(NSSelectorFromString("hide"))
+      self.bannerShown = false
       self.sendLayout()
       invoke.resolve(self.layout())
     }

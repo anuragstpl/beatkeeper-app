@@ -14,6 +14,7 @@ live in the local plugin `plugins/mobilekit` (Kotlin + Swift).
 | `crates/beatkeeper-core` | Metronome engine, click sounds, YIN pitch detector, tap tempo. `cargo test` runs the tests. |
 | `src-tauri` | Tauri app: audio streams (cpal → AAudio / Core Audio), commands, Android project in `gen/android`. |
 | `plugins/mobilekit` | AdMob bottom banner, mic permission, insets, keep-awake, iOS audio session. |
+| `src-tauri/ios-native` | The iOS banner view; it lives in the app target because Google's SDK is a binary framework. |
 | `src` | Screens. |
 
 ## Build
@@ -26,6 +27,7 @@ Locally:
 ```bash
 npm ci
 npm run tauri android dev     # phone or emulator, needs Android Studio + NDK
+npm run ios:init              # once, on a Mac: Xcode project + Google ads SDK (needs xcodegen)
 npm run tauri ios dev         # needs a Mac with Xcode
 ```
 

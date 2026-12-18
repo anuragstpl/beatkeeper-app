@@ -33,8 +33,11 @@ jobs:
       - run: brew install xcodegen
       - run: npm ci
 
-      - name: Generate the Xcode project
-        run: npm run tauri ios init -- --ci
+      - name: Generate the Xcode project (with Google's ads SDK)
+        run: |
+          npm run tauri ios init -- --ci
+          ruby scripts/ios-add-admob.rb
+          cd src-tauri/gen/apple && xcodegen generate
 
       - name: Build (simulator, no signing needed)
         run: npm run tauri ios build -- --debug --target aarch64-sim --ci
