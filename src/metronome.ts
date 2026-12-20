@@ -1,4 +1,5 @@
 import { call, keepAwake, on } from "./native";
+import { askIfDue, noteGoodMoment } from "./review";
 import { choices, openSheet, type Choice } from "./sheet";
 import { save, type Saved } from "./store";
 
@@ -66,6 +67,7 @@ export function setupMetronome(state: Saved): { stop(): void } {
   const startBtn = $("start");
   const startLabel = $("start-label");
   let playing = false;
+  let startedAt = 0;
   let flashTimer = 0;
 
   const settings = () => ({
@@ -266,12 +268,21 @@ export function setupMetronome(state: Saved): { stop(): void } {
       call("metronome_stop").catch(() => {});
       for (const d of beatsEl.children) d.classList.remove("now");
     }
+    if (on) startedAt = Date.now();
     playing = on;
     startBtn.classList.toggle("playing", on);
     startLabel.textContent = on ? "Stop" : "Start";
     keepAwake(on && state.keepAwake);
   }
-  startBtn.addEventListener("click", () => setPlaying(!playing));
+  startBtn.addEventListener("click", async () => {
+    const wasPlaying = playing;
+    await setPlaying(!playing);
+    // A practice session: a minute or more of clicks, stopped by the player.
+    if (wasPlaying && Date.now() - startedAt >= 60_000) {
+      noteGoodMoment();
+      askIfDue(5);
+    }
+  });
 
   renderTempo();
   renderBeats();

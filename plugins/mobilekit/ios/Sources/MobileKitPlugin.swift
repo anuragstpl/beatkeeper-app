@@ -1,4 +1,5 @@
 import AVFoundation
+import StoreKit
 import SwiftRs
 import Tauri
 import UIKit
@@ -106,6 +107,23 @@ class MobileKitPlugin: Plugin {
     DispatchQueue.main.async {
       self.manager.viewController?.overrideUserInterfaceStyle = args.dark ? .dark : .light
       self.manager.viewController?.setNeedsStatusBarAppearanceUpdate()
+      invoke.resolve()
+    }
+  }
+
+  /// The App Store's rating prompt. Apple decides whether it appears (at most three
+  /// times a year per person), so this always resolves, shown or not.
+  @objc public func requestReview(_ invoke: Invoke) throws {
+    DispatchQueue.main.async {
+      if let scene = UIApplication.shared.connectedScenes
+        .first(where: { $0.activationState == .foregroundActive }) as? UIWindowScene
+      {
+        if #available(iOS 16.0, *) {
+          AppStore.requestReview(in: scene)
+        } else {
+          SKStoreReviewController.requestReview(in: scene)
+        }
+      }
       invoke.resolve()
     }
   }
