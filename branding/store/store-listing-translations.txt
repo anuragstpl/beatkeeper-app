@@ -1,0 +1,218 @@
+Store listing translations for Beatkeeper: Metronome & Tuner.
+Each section below is one language. Use the text exactly as written: App name, Short description, Full description.
+
+===== LANGUAGE: es-419 (Spanish (Latin America)) =====
+App name: Beatkeeper: Metrónomo Afinador
+Short description: Metrónomo con tap tempo y afinador para guitarra, bajo, ukelele y violín
+Full description:
+Beatkeeper es un metrónomo y un afinador en una sola app, pensado para practicar cada día con guitarra, bajo, ukelele, violín, piano, batería o voz. Todo está incluido: sin suscripción, sin prueba y sin modo "pro" bloqueado. Un pequeño banner en la parte inferior lo mantiene así.
+
+METRÓNOMO PRECISO
+• Motor de audio con precisión de muestra: el clic no se desvía, ni siquiera en sesiones largas
+• De 20 a 300 BPM: gira el dial, usa + y − o marca el tempo con tap tempo
+• Cualquier compás, con 2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8 y 12/8 a un toque
+• Toca un pulso para acentuarlo o silenciarlo
+• Subdivisiones en corcheas, tresillos o semicorcheas
+• Cuatro sonidos de clic y nombres de tempo (Andante, Allegro, Presto…)
+
+AFINADOR CROMÁTICO
+• Muestra la nota y cuántos cents estás alto o bajo
+• Afinador de guitarra (estándar y drop D), bajo, ukelele y violín, o modo cromático para cualquier nota
+• Detecta automáticamente la cuerda que tocas
+• Tono de referencia ajustable (La4 = 440 Hz por defecto)
+
+PRIVADO
+• Sin cuenta ni registro
+• El micrófono solo lo usa el afinador y el sonido se analiza en tu teléfono; nunca se graba ni se sube
+
+===== LANGUAGE: es-ES (Spanish (Spain)) =====
+App name: Beatkeeper: Metrónomo Afinador
+Short description: Metrónomo con tap tempo y afinador para guitarra, bajo, ukelele y violín
+Full description:
+Beatkeeper es un metrónomo y un afinador en una sola app, pensado para practicar cada día con guitarra, bajo, ukelele, violín, piano, batería o voz. Todo está incluido: sin suscripción, sin prueba y sin modo "pro" bloqueado. Un pequeño banner en la parte inferior lo mantiene así.
+
+METRÓNOMO PRECISO
+• Motor de audio con precisión de muestra: el clic no se desvía, ni siquiera en sesiones largas
+• De 20 a 300 BPM: gira el dial, usa + y − o marca el tempo con tap tempo
+• Cualquier compás, con 2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8 y 12/8 a un toque
+• Toca un pulso para acentuarlo o silenciarlo
+• Subdivisiones en corcheas, tresillos o semicorcheas
+• Cuatro sonidos de clic y nombres de tempo (Andante, Allegro, Presto…)
+
+AFINADOR CROMÁTICO
+• Muestra la nota y cuántos cents estás alto o bajo
+• Afinador de guitarra (estándar y drop D), bajo, ukelele y violín, o modo cromático para cualquier nota
+• Detecta automáticamente la cuerda que tocas
+• Tono de referencia ajustable (La4 = 440 Hz por defecto)
+
+PRIVADO
+• Sin cuenta ni registro
+• El micrófono solo lo usa el afinador y el sonido se analiza en tu teléfono; nunca se graba ni se sube
+
+===== LANGUAGE: pt-BR (Portuguese (Brazil)) =====
+App name: Beatkeeper: Metrônomo Afinador
+Short description: Metrônomo com tap tempo e afinador para violão, guitarra, baixo e ukulele
+Full description:
+Beatkeeper é um metrônomo e um afinador em um só app, feito para o estudo diário de violão, guitarra, baixo, ukulele, violino, piano, bateria ou voz. Tudo está incluído: sem assinatura, sem teste grátis e sem modo "pro" bloqueado. Um pequeno banner na parte de baixo mantém assim.
+
+METRÔNOMO PRECISO
+• Motor de áudio com precisão de amostra: o clique não atrasa, mesmo em sessões longas
+• De 20 a 300 BPM: gire o dial, use + e − ou marque o andamento com tap tempo
+• Qualquer compasso, com 2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8 e 12/8 a um toque
+• Toque em um tempo para acentuar ou silenciar
+• Subdivisões em colcheias, tercinas ou semicolcheias
+• Quatro sons de clique e nomes de andamento (Andante, Allegro, Presto…)
+
+AFINADOR CROMÁTICO
+• Mostra a nota e quantos cents você está acima ou abaixo
+• Afinador de violão e guitarra (padrão e drop D), baixo, ukulele e violino, ou modo cromático para qualquer nota
+• Detecta automaticamente a corda que você está tocando
+• Frequência de referência ajustável (Lá4 = 440 Hz por padrão)
+
+PRIVADO
+• Sem conta e sem cadastro
+• O microfone é usado só pelo afinador e o som é analisado no seu celular; nunca é gravado nem enviado
+
+===== LANGUAGE: id (Indonesian) =====
+App name: Beatkeeper: Metronom & Tuner
+Short description: Metronom dengan tap tempo, plus tuner gitar, bass, ukulele, dan biola
+Full description:
+Beatkeeper adalah metronom dan tuner dalam satu aplikasi, dibuat untuk latihan harian gitar, bass, ukulele, biola, piano, drum, atau vokal. Semua fitur sudah termasuk: tanpa langganan, tanpa masa uji coba, dan tanpa mode "pro" yang dikunci. Satu banner kecil di bagian bawah layar menjaganya tetap begitu.
+
+METRONOM YANG STABIL
+• Mesin audio yang akurat per sampel, jadi ketukan tidak bergeser meski latihan lama
+• 20 sampai 300 BPM: putar dial, pakai tombol + dan −, atau tap tempo
+• Semua birama, dengan preset 2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8, dan 12/8
+• Ketuk satu ketukan untuk memberi aksen atau membisukannya
+• Subdivisi seperdelapan, triol, atau seperenambelas
+• Empat suara klik dan nama tempo (Andante, Allegro, Presto…)
+
+TUNER KROMATIK
+• Menampilkan nada dan berapa cent terlalu tinggi atau rendah
+• Tuner gitar (standar dan drop D), bass, ukulele, dan biola, atau mode kromatik untuk nada apa pun
+• Mendeteksi senar yang sedang kamu mainkan secara otomatis
+• Nada referensi bisa diatur (A4 = 440 Hz secara bawaan)
+
+PRIVASI
+• Tanpa akun dan tanpa pendaftaran
+• Mikrofon hanya dipakai oleh tuner dan suara dianalisis di ponselmu; tidak pernah direkam atau diunggah
+
+===== LANGUAGE: de-DE (German) =====
+App name: Metronom & Stimmgerät
+Short description: Beatkeeper: Metronom mit Tap Tempo und Stimmgerät für Gitarre, Bass, Ukulele
+Full description:
+Beatkeeper ist Metronom und Stimmgerät in einer App, gemacht für das tägliche Üben mit Gitarre, Bass, Ukulele, Geige, Klavier, Schlagzeug oder Gesang. Alles ist enthalten: kein Abo, keine Testphase und kein gesperrter "Pro"-Modus. Ein kleines Banner am unteren Rand sorgt dafür, dass es so bleibt.
+
+PRÄZISES METRONOM
+• Sample-genaue Audio-Engine: Der Klick driftet nicht, auch nicht nach langem Üben
+• 20 bis 300 BPM: Drehregler, + und − oder Tap Tempo
+• Jede Taktart, mit Vorlagen für 2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8 und 12/8
+• Tippe auf einen Schlag, um ihn zu betonen oder stummzuschalten
+• Unterteilung in Achtel, Triolen oder Sechzehntel
+• Vier Klickklänge und Tempobezeichnungen (Andante, Allegro, Presto…)
+
+CHROMATISCHES STIMMGERÄT
+• Zeigt den Ton und wie viele Cent du zu hoch oder zu tief bist
+• Gitarren-Stimmgerät (Standard und Drop D), Bass, Ukulele und Geige, oder chromatisch für jeden Ton
+• Erkennt automatisch, welche Saite du spielst
+• Einstellbarer Kammerton (A4 = 440 Hz)
+
+PRIVAT
+• Kein Konto, keine Anmeldung
+• Das Mikrofon nutzt nur das Stimmgerät; der Klang wird auf deinem Handy ausgewertet und nie aufgenommen oder hochgeladen
+
+===== LANGUAGE: fr-FR (French (France)) =====
+App name: Métronome et Accordeur
+Short description: Métronome avec tap tempo et accordeur pour guitare, basse, ukulélé et violon
+Full description:
+Beatkeeper réunit un métronome et un accordeur dans une seule app, pour travailler chaque jour la guitare, la basse, le ukulélé, le violon, le piano, la batterie ou le chant. Tout est inclus : pas d'abonnement, pas d'essai et pas de mode "pro" verrouillé. Une petite bannière en bas de l'écran permet qu'il en reste ainsi.
+
+UN MÉTRONOME PRÉCIS
+• Moteur audio précis à l'échantillon : le clic ne dérive pas, même après une longue séance
+• De 20 à 300 BPM : molette, boutons + et −, ou tap tempo
+• Toutes les mesures, avec 2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8 et 12/8 en un geste
+• Touchez un temps pour l'accentuer ou le couper
+• Subdivisions en croches, triolets ou doubles croches
+• Quatre sons de clic et les indications de tempo (Andante, Allegro, Presto…)
+
+UN ACCORDEUR CHROMATIQUE
+• Affiche la note et l'écart en cents, trop haut ou trop bas
+• Accordeur guitare (standard et drop D), basse, ukulélé et violon, ou mode chromatique pour toute note
+• Détecte automatiquement la corde jouée
+• Diapason réglable (La4 = 440 Hz par défaut)
+
+CONFIDENTIEL
+• Pas de compte, pas d'inscription
+• Le micro sert uniquement à l'accordeur et le son est analysé sur votre téléphone ; il n'est jamais enregistré ni envoyé
+
+===== LANGUAGE: it-IT (Italian) =====
+App name: Metronomo e Accordatore
+Short description: Beatkeeper: metronomo con tap tempo e accordatore per chitarra, basso, ukulele
+Full description:
+Beatkeeper è un metronomo e un accordatore in un'unica app, pensata per lo studio quotidiano di chitarra, basso, ukulele, violino, pianoforte, batteria o voce. Tutto è incluso: nessun abbonamento, nessuna prova e nessuna modalità "pro" bloccata. Un piccolo banner in basso fa sì che resti così.
+
+UN METRONOMO PRECISO
+• Motore audio preciso al campione: il clic non si sposta, nemmeno dopo una lunga sessione
+• Da 20 a 300 BPM: ruota la manopola, usa + e − oppure il tap tempo
+• Qualsiasi tempo musicale, con 2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8 e 12/8 a portata di tocco
+• Tocca un battito per accentarlo o silenziarlo
+• Suddivisioni in crome, terzine o semicrome
+• Quattro suoni di clic e le indicazioni di tempo (Andante, Allegro, Presto…)
+
+ACCORDATORE CROMATICO
+• Mostra la nota e di quanti cent sei crescente o calante
+• Accordatore per chitarra (standard e drop D), basso, ukulele e violino, o modalità cromatica per qualsiasi nota
+• Riconosce da solo la corda che stai suonando
+• La di riferimento regolabile (La4 = 440 Hz)
+
+PRIVACY
+• Nessun account, nessuna registrazione
+• Il microfono è usato solo dall'accordatore e il suono è analizzato sul telefono; non viene mai registrato né caricato
+
+===== LANGUAGE: ja-JP (Japanese) =====
+App name: Beatkeeper: メトロノーム＆チューナー
+Short description: タップテンポ対応のメトロノームと、ギター・ベース・ウクレレ・バイオリン用チューナー
+Full description:
+Beatkeeper は、メトロノームとチューナーがひとつになった練習アプリです。ギター、ベース、ウクレレ、バイオリン、ピアノ、ドラム、ボーカルの毎日の練習に。すべての機能が使えます。サブスクリプションも体験期間も、ロックされた「プロ版」もありません。画面下の小さなバナー広告ひとつで、この形を保っています。
+
+正確なメトロノーム
+• サンプル単位で正確なオーディオエンジン。長時間の練習でもクリックがずれません
+• 20〜300 BPM。ダイヤル、＋／−ボタン、タップテンポで設定
+• 2/4、3/4、4/4、5/4、6/8、7/8、9/8、12/8 などあらゆる拍子に対応
+• 拍をタップしてアクセントやミュートを設定
+• 8分音符、3連符、16分音符の細分化
+• 4種類のクリック音と速度記号（Andante、Allegro、Presto…）の表示
+
+クロマチックチューナー
+• 音名と、何セント高いか低いかを表示
+• ギター（レギュラー／ドロップD）、ベース、ウクレレ、バイオリン、あらゆる音に使えるクロマチックモード
+• 弾いている弦を自動で判別
+• 基準ピッチを調整可能（初期設定 A4 = 440 Hz）
+
+プライバシー
+• アカウント登録は不要
+• マイクはチューナーだけが使用し、音はスマートフォン内で解析されます。録音やアップロードは一切しません
+
+===== LANGUAGE: hi-IN (Hindi) =====
+App name: Beatkeeper: Metronome & Tuner
+Short description: Tap tempo वाला metronome और guitar, bass, ukulele व violin के लिए tuner
+Full description:
+Beatkeeper एक ही ऐप में metronome और tuner है, जो guitar, bass, ukulele, violin, piano, drums या गायन की रोज़ की practice के लिए बना है। हर फ़ीचर शामिल है: कोई subscription नहीं, कोई trial नहीं और कोई लॉक किया हुआ "pro" मोड नहीं। स्क्रीन के नीचे एक छोटा banner इसे ऐसा ही रखता है।
+
+सटीक METRONOME
+• Sample-accurate audio engine, ताकि लंबी practice में भी click न खिसके
+• 20 से 300 BPM: dial घुमाएँ, + और − दबाएँ या tap tempo से गाने का BPM पता करें
+• हर ताल, 2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8 और 12/8 के preset के साथ
+• किसी beat को टैप करके accent या mute करें
+• Eighths, triplets या sixteenths में subdivision
+• चार click आवाज़ें और tempo नाम (Andante, Allegro, Presto…)
+
+CHROMATIC TUNER
+• Note दिखाता है और बताता है कि आप कितने cents ऊपर या नीचे हैं
+• Guitar tuner (standard और drop D), bass, ukulele और violin, या किसी भी note के लिए chromatic मोड
+• आप कौन-सा string बजा रहे हैं, यह अपने आप पहचानता है
+• Reference pitch बदल सकते हैं (A4 = 440 Hz)
+
+निजी
+• कोई account या sign-up नहीं
+• Microphone सिर्फ़ tuner इस्तेमाल करता है और आवाज़ आपके फ़ोन पर ही जाँची जाती है; न रिकॉर्ड होती है, न अपलोड

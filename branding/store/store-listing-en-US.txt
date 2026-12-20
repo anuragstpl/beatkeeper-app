@@ -1,0 +1,35 @@
+App name: Beatkeeper: Metronome & Tuner
+Short description: Metronome with tap tempo, plus a tuner for guitar, bass, ukulele and violin
+
+Full description:
+Beatkeeper is a metronome and a tuner in one app, made for daily practice on guitar, bass, ukulele, violin, piano, drums or voice. Find the tempo with tap tempo, practise with accents and subdivisions, and tune up with the chromatic tuner before you play. Every feature is included: no subscription, no trial and no locked "pro" mode. One small banner at the bottom of the screen keeps it that way.
+
+METRONOME WITH STEADY TIMING
+• A sample-accurate audio engine written in Rust, so the click does not drift, even after a long practice session
+• Tempo from 20 to 300 BPM: drag the dial, use the + and − buttons (hold to repeat), or tap tempo to find the BPM of a song
+• Time signatures for any meter, with one-tap presets for 2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8 and 12/8
+• Tap a beat to accent it, play it normally or mute it
+• Subdivide each beat into eighths, triplets or sixteenths
+• Four click sounds: woodblock, beep, click and cowbell
+• Tempo markings (Largo, Andante, Allegro, Presto…) shown as you change the BPM
+• Adjustable click volume, and an option to keep the screen on while the metronome plays
+
+TUNER FOR GUITAR, BASS, UKULELE AND VIOLIN
+• Fast, stable pitch detection that shows the note and how many cents sharp or flat you are
+• Guitar tuner for standard tuning and drop D, plus bass, ukulele and violin
+• Chromatic tuner mode for any note, so it also works for voice, wind and other instruments
+• Auto-detects which string you are playing
+• Adjustable reference pitch (A4 = 440 Hz by default), for orchestras and older recordings
+
+GOOD FOR
+• Daily practice with a click track, from slow scales to fast runs
+• Learning a song at its real tempo with tap tempo
+• Odd meters and polyrhythm practice with accents and subdivisions
+• Quick tuning before a lesson, rehearsal or gig
+
+PRIVATE BY DESIGN
+• No account, no sign-up
+• The microphone is used only by the tuner, and the sound is analysed on your phone; it is never recorded or uploaded
+• Your settings stay on your device
+
+Clean, modern design with large controls that are easy to hit on a music stand.
