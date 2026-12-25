@@ -1,0 +1,600 @@
+2026-12-25 05:43:10.728 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] 0x105bb2318 - [pageProxyID=45, webPageID=46, PID=32085] WebPageProxy::decidePolicyForNavigationAction: frameID=25769803778, isMainFrame=0, navigationID=0
+2026-12-25 05:43:10.728 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: ProgressTracker::progressCompleted: frameID 25769803778, value 0.221389, tracked frames 2, originating frameID 4294967299, isMainLoad 1
+2026-12-25 05:43:10.728 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46 frameID=25769803778 isMainFrame=0] FrameLoader::checkLoadCompleteForThisFrame: Finished frame load
+2026-12-25 05:43:10.728 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [pageID=46, frameID=25769803778, isMainFrame=0] DocumentLoader::startLoadingMainResource: Returning empty document
+2026-12-25 05:43:10.728 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:AppSSO] 0x1110400d0 - SOAuthorizationCoordinator::tryAuthorize
+2026-12-25 05:43:10.728 A  Beatkeeper[31535:18e3c] (AppSSO) canPerformAuthorizationWithURL
+2026-12-25 05:43:10.728 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=27] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:10.729 A  Beatkeeper[31535:18e3c] (AppSSOCore) canPerformAuthorizationWithURL
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=27] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18e3c] [com.apple.authkit:nto] Fetching native takeover URLs
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=27] WebResourceLoader::didFinishResourceLoad: (length=3287)
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] 0x105bb2318 - [pageProxyID=45, webPageID=46, PID=32085] WebPageProxy::didStartProvisionalLoadForFrame: frameID=25769803778, isMainFrame=0
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] 0x105bb2318 - [pageProxyID=45, webPageID=46, PID=32085] WebPageProxy::didCommitLoadForFrame: frameID=25769803778, isMainFrame=0
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=27 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=26] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] 0x105bb2318 - [pageProxyID=45, webPageID=46, PID=32085] WebPageProxy::didFinishDocumentLoadForFrame: frameID=25769803778, isMainFrame=0
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=26] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=26 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] beginSafeBrowsingCheck: no threat, completing navigationID=1886
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=28] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] 0x105bb2318 - [pageProxyID=45, webPageID=46, PID=32085] WebPageProxy::didFinishLoadForFrame: frameID=25769803778, isMainFrame=0
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=28] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=28 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=31] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=31] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=31 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=29] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=29] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:10.729 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=29 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:10.730 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=30] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:10.730 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=30] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:10.730 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=30 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:10.730 Df Beatkeeper[31535:18eb3] [com.apple.authkit:nto] URL shouldn't be processed
+2026-12-25 05:43:10.730 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webFrameID=25769803777, webPageID=46] WebFrameLoaderClient::dispatchDecidePolicyForNavigationAction: Got policyAction Use from async IPC
+2026-12-25 05:43:10.730 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:AppSSO] SOAuthorizationCoordinator::tryAuthorize: The requested URL is not registered for AppSSO handling. No further action needed.
+2026-12-25 05:43:10.730 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] 0x105bb2318 - [pageProxyID=45, webPageID=46, PID=32085] WebPageProxy::decidePolicyForNavigationAction: listener called: frameID=25769803778, isMainFrame=0, navigationID=1886, policyAction=Use, isAppBoundDomain=0, wasNavigationIntercepted=0
+2026-12-25 05:43:10.730 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] 0x105bb2318 - [pageProxyID=45, webPageID=46, PID=32085] WebPageProxy::receivedNavigationActionPolicyDecision: frameID=25769803778, isMainFrame=0, navigationID=1886, policyAction=Use
+2026-12-25 05:43:10.787 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=51] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:10.787 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=51 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:10.787 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=51] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:10.787 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=51] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:10.787 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=51] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:10.834 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=52] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:10.834 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=52 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:10.834 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=52] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:10.834 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=52] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:10.834 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=52] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:10.844 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=56] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:10.844 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=56 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:10.844 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=56] WebLoaderStrategy::scheduleLoad: URL will be loaded as data
+2026-12-25 05:43:10.844 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=0, frameID=0, resourceID=0] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:10.844 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ProcessSuspension] WebContent[32085]: [webPageID=46] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=1, new=0, old=1)
+2026-12-25 05:43:10.844 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Layout] WebContent[32085]: [pageID=46, frameID=4294967299, isMainFrame=1] LocalFrameView::fireLayoutRelatedMilestonesIfNeeded: Firing first visually non-empty layout milestone on the main frame
+2026-12-25 05:43:10.844 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Layout] WebContent[32085]: [webFrameID=4294967299, webPageID=46] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstVisuallyNonEmptyLayout)
+2026-12-25 05:43:10.845 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Layout] WebContent[32085]: [webFrameID=4294967299, webPageID=46] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidFirstVisuallyNonEmptyLayoutForFrame
+2026-12-25 05:43:10.845 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Layout] WebContent[32085]: [webFrameID=4294967299, webPageID=46] WebLocalFrameLoaderClient::completePageTransitionIfNeeded: dispatching didCompletePageTransition
+2026-12-25 05:43:10.845 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webFrameID=25769803778, webPageID=46] WebFrameLoaderClient::dispatchDecidePolicyForNavigationAction: Got policyAction Use from async IPC
+2026-12-25 05:43:10.845 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=51] WebResourceLoader::didReceiveResponse: (httpStatusCode=204)
+2026-12-25 05:43:10.845 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=51] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 05:43:10.845 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=51 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:10.846 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] 0x105bb2318 - [pageProxyID=45, webPageID=46, PID=32085] WebPageProxy::didFinishDocumentLoadForFrame: frameID=4294967299, isMainFrame=1
+2026-12-25 05:43:10.846 Df Beatkeeper[31535:18eff] [com.apple.CoreAnalytics:client] WebContent[32085] No XPC connection in Simulator
+2026-12-25 05:43:10.847 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=56 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:10.871 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=52] WebResourceLoader::didReceiveResponse: (httpStatusCode=204)
+2026-12-25 05:43:10.871 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=52] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 05:43:10.871 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=52 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:10.876 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=60] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:10.876 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=60 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:10.876 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=60] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:10.876 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=60] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:10.876 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=60] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:10.936 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x111128150 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 05:43:10.936 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 32066
+2026-12-25 05:43:10.936 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4510 - [PID=32066, throttler=0x1110cc710] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 05:43:11.370 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Layout] WebContent[32085]: [webFrameID=4294967299, webPageID=46] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidFirstLayoutForFrame
+2026-12-25 05:43:11.370 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Layout] WebContent[32085]: [webFrameID=4294967299, webPageID=46] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstLayout)
+2026-12-25 05:43:11.383 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Layout] WebContent[32085]: [webFrameID=4294967299, webPageID=46] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstMeaningfulPaint)
+2026-12-25 05:43:11.385 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=60] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:11.385 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: [webPageID=46, frameID=4294967299, resourceID=60] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:11.385 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46, frameID=4294967299, resourceID=60 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:11.386 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46 frameID=4294967299 isMainFrame=1] FrameLoader::setState: main frame load completed
+2026-12-25 05:43:11.386 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]: Memory usage info dump at MainFrameLoadCompleted:
+2026-12-25 05:43:11.386 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]:   page_count: 1
+2026-12-25 05:43:11.386 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]:   backforward_cache_page_count: 0
+2026-12-25 05:43:11.386 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]:   document_count: 3
+2026-12-25 05:43:11.386 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]:   javascript_gc_heap_capacity_mb: 10
+2026-12-25 05:43:11.386 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]:   javascript_gc_heap_extra_memory_size_mb: 3
+2026-12-25 05:43:11.386 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]:   internal_mb: 38
+2026-12-25 05:43:11.387 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]:   compressed_mb: 0
+2026-12-25 05:43:11.387 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]:   phys_footprint_mb: 40
+2026-12-25 05:43:11.387 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]:   resident_size_mb: 179
+2026-12-25 05:43:11.387 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]:   virtual_size_mb: 418718
+2026-12-25 05:43:11.387 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: ProgressTracker::progressCompleted: frameID 4294967299, value 0.770240, tracked frames 1, originating frameID 4294967299, isMainLoad 1
+2026-12-25 05:43:11.387 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Network] WebContent[32085]: ProgressTracker::finalProgressComplete: value 0.770240, tracked frames 0, originating frameID 4294967299, isMainLoad 1, isMainLoadProgressing 0
+2026-12-25 05:43:11.387 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ResourceLoading] WebContent[32085]: [pageID=46 frameID=4294967299 isMainFrame=1] FrameLoader::checkLoadCompleteForThisFrame: Finished frame load
+2026-12-25 05:43:11.388 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] 0x105bb2318 - [pageProxyID=45, webPageID=46, PID=32085] WebPageProxy::didFinishLoadForFrame: frameID=4294967299, isMainFrame=1
+2026-12-25 05:43:11.388 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1111281c0 - NavigationState will release its process network assertion soon because the page load completed
+2026-12-25 05:43:11.389 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e40c0 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.389 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4150 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.390 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4210 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.390 Df Beatkeeper[31535:18eb4] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.google.backgroundPing, expirationHandler: <__NSMallocBlock__: 0x138436a90>
+2026-12-25 05:43:11.391 Df Beatkeeper[31535:18eb4] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 05:43:11.391 Df Beatkeeper[31535:18eb4] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 05:43:11.391 Df Beatkeeper[31535:18eb4] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x134eda1c0>
+2026-12-25 05:43:11.392 Df Beatkeeper[31535:18eb4] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x134eda1c0>
+2026-12-25 05:43:11.392 Df Beatkeeper[31535:18eb4] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x134f9ef00>: taskID = 2, taskName = com.google.backgroundPing, creationTime = 1365 (elapsed = 0).
+2026-12-25 05:43:11.393 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Task <2CC7DB87-6AFB-4FB2-9B91-76F634E8B59C>.<1> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 05:43:11.395 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:11.395 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:11.397 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Connection 0: creating secure tcp or quic connection
+2026-12-25 05:43:11.397 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Connection 11: enabling TLS
+2026-12-25 05:43:11.397 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e40c0 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.397 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:11.398 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:11.398 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4150 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.398 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:11.398 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:11.398 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Connection 11: starting, TC(0x0)
+2026-12-25 05:43:11.398 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4210 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.399 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11 DC1686AE-E02F-496B-A179-980BCBDAB0E5 Hostname#bc966a5d:443 quic-connection, url: https://googleads.g.doubleclick.net/pagead/interaction/, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{6DEDC042-05D0-44CB-B2A1-F8B29CC6F441}{(null)}{Y}{2}{0x0} (private), proc: 1D015A88-D7E3-348C-8B44-6C5279E93155, delegated upid: 0] start
+2026-12-25 05:43:11.400 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11 Hostname#bc966a5d:443 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-25 05:43:11.401 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11 Hostname#bc966a5d:443 waiting parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 2AED5CC8-6E5D-42FE-95F7-02B4C2DE8F31
+2026-12-25 05:43:11.401 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11 Hostname#bc966a5d:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.001s
+2026-12-25 05:43:11.401 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C11] reporting state preparing
+2026-12-25 05:43:11.402 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11 Hostname#bc966a5d:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_child @0.002s
+2026-12-25 05:43:11.402 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1 Hostname#bc966a5d:443 initial path ((null))] event: path:start @0.002s
+2026-12-25 05:43:11.403 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1 Hostname#bc966a5d:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.003s, uuid: 2AED5CC8-6E5D-42FE-95F7-02B4C2DE8F31
+2026-12-25 05:43:11.403 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1 Hostname#bc966a5d:443 in_progress transform (satisfied (Path is satisfied), interface: en0)] event: transform:start @0.003s
+2026-12-25 05:43:11.403 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1 Hostname#bc966a5d:443 initial path ((null))] event: path:start @0.003s
+2026-12-25 05:43:11.403 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1 Hostname#bc966a5d:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.003s, uuid: 3E81FE14-A122-47A5-AE0F-B934FC0499A8
+2026-12-25 05:43:11.404 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1 Hostname#bc966a5d:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.004s
+2026-12-25 05:43:11.405 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Task <2CC7DB87-6AFB-4FB2-9B91-76F634E8B59C>.<1> setting up Connection 11
+2026-12-25 05:43:11.406 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_endpoint_resolver_update [C11.1.1 Hostname#bc966a5d:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#88c76162:443
+2026-12-25 05:43:11.406 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_endpoint_resolver_update [C11.1.1 Hostname#bc966a5d:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#d3b1a2d4:443
+2026-12-25 05:43:11.406 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_endpoint_resolver_update [C11.1.1 Hostname#bc966a5d:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#d06d1bc2:443
+2026-12-25 05:43:11.406 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_endpoint_resolver_update [C11.1.1 Hostname#bc966a5d:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#78d4a967:443
+2026-12-25 05:43:11.406 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_endpoint_resolver_update [C11.1.1 Hostname#bc966a5d:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#d1e13208:443
+2026-12-25 05:43:11.406 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_endpoint_resolver_update [C11.1.1 Hostname#bc966a5d:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#9492e17b:443
+2026-12-25 05:43:11.407 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_endpoint_resolver_update [C11.1.1 Hostname#bc966a5d:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#22186592:443
+2026-12-25 05:43:11.407 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_endpoint_resolver_update [C11.1.1 Hostname#bc966a5d:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#1c933f69:443
+2026-12-25 05:43:11.407 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1 Hostname#bc966a5d:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.007s
+2026-12-25 05:43:11.407 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1.1 IPv4#88c76162:443 initial path ((null))] event: path:start @0.007s
+2026-12-25 05:43:11.407 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1.1 IPv4#88c76162:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.007s, uuid: 1B6BBD59-1B2E-4AEA-A27D-3155DBD0950F
+2026-12-25 05:43:11.408 Df Beatkeeper[31535:18eb4] [com.apple.network:quic] quic_conn_initialize_inner [C11.1.1.1:2] [-6181cca5e55c16fc] created QUIC connection (spin bit enabled)
+2026-12-25 05:43:11.408 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1.1 IPv4#88c76162:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.009s
+2026-12-25 05:43:11.409 Df Beatkeeper[31535:18eb4] [com.apple.network:quic] quic_crypto_new_flow [C11.1.1.1:2] [-6181cca5e55c16fc] TLS stream is: [C12]
+2026-12-25 05:43:11.409 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C12 76D45228-2535-4623-8A92-BDD21EDE5A0F IPv4#88c76162:443 quic-connection, url: https://googleads.g.doubleclick.net/pagead/interaction/, tls, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{6DEDC042-05D0-44CB-B2A1-F8B29CC6F441}{(null)}{Y}{2}{0x0} (private), proc: 1D015A88-D7E3-348C-8B44-6C5279E93155, delegated upid: 0] start
+2026-12-25 05:43:11.409 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C12 IPv4#88c76162:443 initial socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:start @0.000s
+2026-12-25 05:43:11.409 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C12 IPv4#88c76162:443 waiting socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 1B6BBD59-1B2E-4AEA-A27D-3155DBD0950F
+2026-12-25 05:43:11.410 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C12 IPv4#88c76162:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.000s
+2026-12-25 05:43:11.410 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C12] reporting state preparing
+2026-12-25 05:43:11.410 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_flow_connected [C12 IPv4#88c76162:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 05:43:11.410 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C12 IPv4#88c76162:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.000s
+2026-12-25 05:43:11.410 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_session_apply_protocol_options_for_transport_block_invoke_2(2367) [C12:1][0x105a2a360] TLS configured [server(0) min_version(0x0304) max_version(0x0304) name(redacted) tickets(false) false_start(false) enforce_ev(false) enforce_ats(false) ats_non_pfs_ciphersuite_allowed(false) cc_mode_enforced(false) ech(false) pqtls(true), pake(false) skip_ats_trust(false)]
+2026-12-25 05:43:11.410 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2806) [C12:1][0x105a2a360] Client handshake started
+2026-12-25 05:43:11.410 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS client enter_early_data
+2026-12-25 05:43:11.411 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS client read_server_hello
+2026-12-25 05:43:11.411 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_socket_handle_socket_event [C11.1.1.1:2] Socket received CONNECTED event
+2026-12-25 05:43:11.414 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client read_hello_retry_request
+2026-12-25 05:43:11.414 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client read_server_hello
+2026-12-25 05:43:11.414 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client read_encrypted_extensions
+2026-12-25 05:43:11.415 Df Beatkeeper[31535:18e3c] [com.apple.xpc:connection] [0x134fd7200] activating connection: mach=true listener=false peer=false name=com.apple.ScreenTimeAgent
+2026-12-25 05:43:11.422 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ViewState] 0x134c31000 (pageProxyID=45) -[WKWebView _didCommitLayerTree:] - received a commit (7) while deferring visible content rect updates (dynamicViewportUpdateMode 0, resetViewStateAfterTransactionID 7, sizeChangedSinceLastVisibleContentRectUpdate 0, [_scrollView isZoomBouncing] 0, currentlyAdjustingScrollViewInsetsForKeyboard 0)
+2026-12-25 05:43:11.424 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 05:43:11.425 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ViewState] 0x134c31000 (pageProxyID=45) -[WKWebView _updateVisibleContentRects:] - performing first visible content rect update after deferring updates
+2026-12-25 05:43:11.427 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client read_certificate_request
+2026-12-25 05:43:11.428 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client read_server_certificate
+2026-12-25 05:43:11.428 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client read_server_certificate_verify
+2026-12-25 05:43:11.429 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async(2249) [C12:1][0x105a2a360] Performing external trust evaluation
+2026-12-25 05:43:11.429 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.429 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.429 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.429 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external(2234) [C12:1][0x105a2a360] Asyncing for external verify block
+2026-12-25 05:43:11.430 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Connection 11: asked to evaluate TLS Trust
+2026-12-25 05:43:11.430 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Task <2CC7DB87-6AFB-4FB2-9B91-76F634E8B59C>.<1> auth completion disp=1 cred=0x0
+2026-12-25 05:43:11.430 Df Beatkeeper[31535:18eb4] [com.apple.securityd:trust] (Trust 0x134fc0000) No pending evals, starting
+2026-12-25 05:43:11.430 A  Beatkeeper[31535:18eb4] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 05:43:11.430 Df Beatkeeper[31535:18eb4] [com.apple.xpc:connection] [0x134fd61c0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 05:43:11.431 Df Beatkeeper[31535:18eb4] [com.apple.securityd:trust] (Trust 0x134fc0000) Completed async eval kickoff
+2026-12-25 05:43:11.436 Df Beatkeeper[31535:18eb3] [com.apple.securityd:trust] (Trust 0x134fc0000) trustd returned 4
+2026-12-25 05:43:11.436 Df Beatkeeper[31535:18eb3] [com.apple.CFNetwork:Default] System Trust Evaluation yielded status(0)
+2026-12-25 05:43:11.436 Df Beatkeeper[31535:18eb3] [com.apple.securityd:trust] (Trust 0x134fc0b40) No pending evals, starting
+2026-12-25 05:43:11.436 A  Beatkeeper[31535:18eb3] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 05:43:11.437 Df Beatkeeper[31535:18eb3] [com.apple.xpc:connection] [0x134fd7340] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 05:43:11.438 Df Beatkeeper[31535:18eb3] [com.apple.securityd:trust] (Trust 0x134fc0b40) Completed async eval kickoff
+2026-12-25 05:43:11.438 Df Beatkeeper[31535:18eb3] [com.apple.xpc:connection] [0x134fd61c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:11.443 Df Beatkeeper[31535:18eb4] [com.apple.securityd:trust] (Trust 0x134fc0b40) trustd returned 4
+2026-12-25 05:43:11.443 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Connection 11: TLS Trust result 0
+2026-12-25 05:43:11.443 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external_block_invoke_3(2148) [C12:1][0x105a2a360] Returning from external verify block with result: true
+2026-12-25 05:43:11.443 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_certificate_verify_callback(2430) [C12:1][0x105a2a360] Certificate verification result: OK
+2026-12-25 05:43:11.444 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client read_server_finished
+2026-12-25 05:43:11.444 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client send_end_of_early_data
+2026-12-25 05:43:11.444 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client send_client_encrypted_extensions
+2026-12-25 05:43:11.444 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client send_client_certificate
+2026-12-25 05:43:11.444 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client complete_second_flight
+2026-12-25 05:43:11.445 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.445 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.445 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.445 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.445 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.445 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.445 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS 1.3 client done
+2026-12-25 05:43:11.445 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS client finish_client_handshake
+2026-12-25 05:43:11.445 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C12:1][0x105a2a360] Client handshake state: TLS client done
+2026-12-25 05:43:11.446 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_info_handler(2812) [C12:1][0x105a2a360] Client handshake done
+2026-12-25 05:43:11.446 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.446 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.446 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.446 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C12:1][0x105a2a360] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(35ms) flight_time(17ms) rtt(4ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 05:43:11.446 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_flow_connected [C12 IPv4#88c76162:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 05:43:11.446 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C12 IPv4#88c76162:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.036s
+2026-12-25 05:43:11.446 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C12] reporting state ready
+2026-12-25 05:43:11.446 Df Beatkeeper[31535:18eb4] [com.apple.xpc:connection] [0x134fd7340] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:11.446 Df Beatkeeper[31535:18eb4] [com.apple.network:quic] quic_pmtud_restart [C11.1.1.1:2] [-e181cca5e55c16fc] PMTUD enabled, max PMTU: 1500, header size: 28, current PMTU 1228
+2026-12-25 05:43:11.446 Df Beatkeeper[31535:18eb4] [com.apple.network:quic] quic_crypto_tls_ready_inner [C11.1.1.1:2] [-e181cca5e55c16fc] QUIC connection established in 37.199 ms, RTT 2.564 ms
+2026-12-25 05:43:11.446 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_flow_connected [C11.1.1.1 IPv4#88c76162:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 05:43:11.446 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1.1 IPv4#88c76162:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.046s
+2026-12-25 05:43:11.446 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_flow_connected [C11.1.1.1 IPv4#88c76162:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (CFNetworkConnection-2279704836)
+2026-12-25 05:43:11.447 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1.1 IPv4#88c76162:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.047s
+2026-12-25 05:43:11.447 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1 Hostname#bc966a5d:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.047s
+2026-12-25 05:43:11.447 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1 Hostname#bc966a5d:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.047s
+2026-12-25 05:43:11.447 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_flow_connected [C11 IPv4#88c76162:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+2026-12-25 05:43:11.447 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11 IPv4#88c76162:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.047s
+2026-12-25 05:43:11.447 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C11] reporting state ready
+2026-12-25 05:43:11.448 E  Beatkeeper[31535:18eb4] [com.apple.network:] nw_protocol_instance_set_output_handler Not calling remove_input_handler on 0x105bd2000:socket
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.network:quic] quic_migration_path_event_block_invoke [C11.1.1.1:2] [-e181cca5e55c16fc] path 611ad652cd3dc13c over en0 received event established
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.network:quic] quic_migration_evaluate_primary [C11.1.1.1:2] [-e181cca5e55c16fc] promoted path 0x13849ca80 over en0 to primary
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.network:] nw_protocol_instance_report_ready [C11.1.1.1:2] Calling notify with interface en0 for flow_registration CBCBC894-F960-480E-95D4-FD73019B9D89
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1.1 IPv4#88c76162:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.048s, uuid: 1B6BBD59-1B2E-4AEA-A27D-3155DBD0950F
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1.1 Hostname#bc966a5d:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.048s, uuid: 3E81FE14-A122-47A5-AE0F-B934FC0499A8
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11.1 Hostname#bc966a5d:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.048s, uuid: 2AED5CC8-6E5D-42FE-95F7-02B4C2DE8F31
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11 IPv4#88c76162:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.048s, uuid: 2AED5CC8-6E5D-42FE-95F7-02B4C2DE8F31
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.network:quic] quic_stream_create_inbound [C11.1.1.1:2] [-e181cca5e55c16fc] creating inbound stream 3
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.network:quic] quic_migration_evaluate [C11.1.1.1:2] [-e181cca5e55c16fc] evaluating path migration
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.network:quic] quic_migration_evaluate_block_invoke [C11.1.1.1:2] [-e181cca5e55c16fc] path 611ad652cd3dc13c state validated (0), ifname en0, primary? 1, initial? 1, fallback? 0, preferred? 0 lossy? 0
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.network:quic] quic_migration_evaluate [C11.1.1.1:2] [-e181cca5e55c16fc] current path is usable, no strong fallback or we are probing
+2026-12-25 05:43:11.448 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Connection 11: connected successfully
+2026-12-25 05:43:11.449 E  Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C11] Connection has no local endpoint
+2026-12-25 05:43:11.449 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Connection 11: TLS handshake complete
+2026-12-25 05:43:11.449 E  Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C11] Connection has no local endpoint
+2026-12-25 05:43:11.449 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Connection 11: ready C(N) E(N)
+2026-12-25 05:43:11.450 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.450 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.450 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.450 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C12:1][0x105a2a360] Asyncing for session update block
+2026-12-25 05:43:11.450 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.450 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.450 A  Beatkeeper[31535:18eb4] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.450 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C12:1][0x105a2a360] Asyncing for session update block
+2026-12-25 05:43:11.450 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C12:1][0x105a2a360] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(35ms) flight_time(17ms) rtt(4ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 05:43:11.450 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] nw_flow_connected [C12 IPv4#88c76162:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 05:43:11.450 Df Beatkeeper[31535:18eb4] [com.apple.network:connection] [C11] event: client:connection_reused @0.050s
+2026-12-25 05:43:11.451 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Task <2CC7DB87-6AFB-4FB2-9B91-76F634E8B59C>.<1> now using Connection 11
+2026-12-25 05:43:11.454 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C12:1][0x105a2a360] Returning from session update block
+2026-12-25 05:43:11.454 Df Beatkeeper[31535:18eb4] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C12:1][0x105a2a360] Returning from session update block
+2026-12-25 05:43:11.454 Df Beatkeeper[31535:18eb4] [com.apple.cfnetwork:h3stream] 0x13849ddd8 ID=0 Task <2CC7DB87-6AFB-4FB2-9B91-76F634E8B59C>.<1> sent request, body N 0
+2026-12-25 05:43:11.501 Df Beatkeeper[31535:18eb3] [com.apple.network:quic] quic_stream_create_inbound [C11.1.1.1:2] [-e181cca5e55c16fc] creating inbound stream 7 (out of order)
+2026-12-25 05:43:11.501 Df Beatkeeper[31535:18eb3] [com.apple.network:quic] quic_stream_create_inbound [C11.1.1.1:2] [-e181cca5e55c16fc] creating inbound stream 11
+2026-12-25 05:43:11.502 Df Beatkeeper[31535:18eb3] [com.apple.cfnetwork:h3stream] 0x13849ddd8 ID=0 Task <2CC7DB87-6AFB-4FB2-9B91-76F634E8B59C>.<1> received response, status 200 content K
+2026-12-25 05:43:11.502 A  Beatkeeper[31535:18eb3] (Security) SecTrustEvaluateIfNecessary
+2026-12-25 05:43:11.502 Df Beatkeeper[31535:18eb3] [com.apple.xpc:connection] [0x134fd7340] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 05:43:11.504 Df Beatkeeper[31535:18eb3] [com.apple.xpc:connection] [0x134fd7340] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:11.504 Df Beatkeeper[31535:18eb3] [com.apple.CFNetwork:Default] Task <2CC7DB87-6AFB-4FB2-9B91-76F634E8B59C>.<1> response ended
+2026-12-25 05:43:11.504 Df Beatkeeper[31535:18eb3] [com.apple.network:connection] [C11] event: client:connection_idle @0.104s
+2026-12-25 05:43:11.504 Df Beatkeeper[31535:18eb3] [com.apple.CFNetwork:Default] Task <2CC7DB87-6AFB-4FB2-9B91-76F634E8B59C>.<1> done using Connection 11
+2026-12-25 05:43:11.504 Df Beatkeeper[31535:18eb3] [com.apple.CFNetwork:Summary] Task <2CC7DB87-6AFB-4FB2-9B91-76F634E8B59C>.<1> summary for task success {transaction_duration_ms=110, response_status=200, connection=11, protocol="h3", domain_lookup_duration_ms=3, connect_duration_ms=38, secure_connection_duration_ms=37, private_relay=false, request_start_ms=57, request_duration_ms=3, response_start_ms=108, response_duration_ms=2, request_bytes=1531, request_throughput_kbps=4050, response_bytes=367, response_throughput_kbps=1170, cache_hit=false}
+2026-12-25 05:43:11.504 Df Beatkeeper[31535:18eb3] [com.apple.CFNetwork:Default] Task <2CC7DB87-6AFB-4FB2-9B91-76F634E8B59C>.<1> finished successfully
+2026-12-25 05:43:11.504 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-25 05:43:11.504 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x134f9ef00>: taskID = 2, taskName = com.google.backgroundPing, creationTime = 1365 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x1384371e0>
+2026-12-25 05:43:11.504 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x134eda1c0> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x134f9ef00>: taskID = 2, taskName = com.google.backgroundPing, creationTime = 1365 (elapsed = 0))
+2026-12-25 05:43:11.504 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x134eda1c0> for task identifier: 2
+2026-12-25 05:43:11.520 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] 0x105bb2318 - [pageProxyID=45, webPageID=46, PID=32085] WebPageProxy::didGeneratePageLoadTiming: url=<private> firstVisualLayout=0.648 firstMeaningfulPaint=1.219 domContentLoaded=0.649 loadEvent=1.190 subresourcesFinished=1.190
+2026-12-25 05:43:11.748 E  Beatkeeper[31535:193a5] [com.apple.locationd.Core:Core] {"msg":"file does not exist... clearing", "file":/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, "error":Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.CoreMotion.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, NSURL=file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed%20Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, NSUnderlyingError=0x13b880900 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}}
+2026-12-25 05:43:11.750 A  Beatkeeper[31535:193a5] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-25 05:43:11.752 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSwapping] 0x1110b8230 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled because process swap on navigation is disabled
+2026-12-25 05:43:11.757 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] 0x134fbd908 - PageConfiguration::delaysWebProcessLaunchUntilFirstLoad() -> false because of associated processPool value
+2026-12-25 05:43:11.757 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] 0x134e44a08 - WebProcessPool::createWebPage: Not delaying WebProcess launch
+2026-12-25 05:43:11.757 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] 0x1110cd200 - [PID=0] WebProcessProxy::constructor:
+2026-12-25 05:43:11.757 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/5BE88E82-DDE6-4997-8300-42700B0FD914/data/Containers/Bundle/Application/11008420-1956-4ED5-AB24-34E924EFFD23/Beatkeeper.app'
+2026-12-25 05:43:11.757 Df Beatkeeper[31535:18e3c] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-25 05:43:11.758 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/5BE88E82-DDE6-4997-8300-42700B0FD914/data/Containers/Data/Application/FE86B780-F9A8-4055-9736-EA9064120CB6/Library/WebKit/com.anuragstpl.beatkeeper/WebsiteData/MediaKeys/v1'
+2026-12-25 05:43:11.758 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e40c0 - [PID=0, throttler=0x1110cd290] ProcessThrottler::Activity::Activity: Starting foreground activity / 'Process initialization'
+2026-12-25 05:43:11.759 Df Beatkeeper[31535:18eb2] [com.apple.extensionkit:launch] Launching process with config: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: 11136DE4-574C-4373-BE29-2F2FCD17254E])
+2026-12-25 05:43:11.759 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] 0x105bb2a18 - [pageProxyID=1892, webPageID=1893, PID=0] WebPageProxy::constructor, site isolation enabled 0
+2026-12-25 05:43:11.759 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Media] PlaybackSessionManagerProxy::PlaybackSessionManagerProxy(1028937256)
+2026-12-25 05:43:11.759 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::VideoPresentationManagerProxy(1028937256)
+2026-12-25 05:43:11.760 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] 0x1110cd200 - [PID=0] WebProcessProxy::addExistingWebPage: webPage=0x105bb2a18, pageProxyID=1892, webPageID=1893
+2026-12-25 05:43:11.760 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSwapping] 0x1110b8230 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled by client
+2026-12-25 05:43:11.760 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] Created visibility propagation interaction <_UIVisibilityPropagationInteraction: 0x10586efa0> for process with PID=31609
+2026-12-25 05:43:11.791 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ViewState] 0x105aed000 - WKApplicationStateTrackingView: View with page [0x105bb2318, pageProxyID=45] was removed from a window, _lastObservedStateWasBackground=0
+2026-12-25 05:43:11.791 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ViewState] 0x134c31000 (pageProxyID=45) -[WKWebView _endLiveResize]
+2026-12-25 05:43:11.797 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ViewState] 0x1110c4220 - ApplicationStateTracker: add observers for scene
+2026-12-25 05:43:11.797 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ViewState] 0x105aed000 - WKApplicationStateTrackingView: View with page [0x105bb2318, pageProxyID=45] was added to a window, _lastObservedStateWasBackground=0, isNowBackground=0
+2026-12-25 05:43:11.797 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ViewState] 0x134c31000 (pageProxyID=45) -[WKWebView _endLiveResize]
+2026-12-25 05:43:11.798 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.google.backgroundPing, expirationHandler: <__NSMallocBlock__: 0x134eaf210>
+2026-12-25 05:43:11.798 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 05:43:11.798 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 05:43:11.798 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x134edb570>
+2026-12-25 05:43:11.798 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x134edb570>
+2026-12-25 05:43:11.798 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x138465b00>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 1365 (elapsed = 0).
+2026-12-25 05:43:11.799 Df Beatkeeper[31535:18eb7] [com.apple.CFNetwork:Default] Task <1DFBB8A5-AE51-43F5-ADF1-3C7FAB82541D>.<2> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 05:43:11.799 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4240 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.799 Df Beatkeeper[31535:18eb7] [com.apple.CFNetwork:Default] Connection 0: creating secure tcp or quic connection
+2026-12-25 05:43:11.803 Df Beatkeeper[31535:18eb7] [com.apple.CFNetwork:Default] Connection 13: enabling TLS
+2026-12-25 05:43:11.803 Df Beatkeeper[31535:18eb7] [com.apple.CFNetwork:Default] Connection 13: starting, TC(0x0)
+2026-12-25 05:43:11.803 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13 FF8AAC40-9002-4C65-BE6E-85776D864EB6 Hostname#8d2a2d8e:443 quic-connection, url: https://pagead2.googleadservices.com/pagead/adview, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{6DEDC042-05D0-44CB-B2A1-F8B29CC6F441}{(null)}{Y}{2}{0x0} (private), proc: 1D015A88-D7E3-348C-8B44-6C5279E93155, delegated upid: 0] start
+2026-12-25 05:43:11.803 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13 Hostname#8d2a2d8e:443 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-25 05:43:11.804 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:11.804 Df Beatkeeper[31535:18eb3] [com.apple.network:path] nw_path_libinfo_path_check [3A8A5145-3797-414D-A360-7FB3CF432A92 Hostname#4a453217:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: satisfied (Path is satisfied), interface: en0
+2026-12-25 05:43:11.804 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:11.807 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13 Hostname#8d2a2d8e:443 waiting parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.003s, uuid: 6DE5C9B9-4BE9-46D7-9727-49D90F39CE62
+2026-12-25 05:43:11.807 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13 Hostname#8d2a2d8e:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.003s
+2026-12-25 05:43:11.807 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C13] reporting state preparing
+2026-12-25 05:43:11.812 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4240 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.812 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4360 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.812 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4420 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.812 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e44b0 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.813 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4570 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.813 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e45d0 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.813 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ViewState] 0x105bb2318 - [pageProxyID=45, webPageID=46, PID=32085] WebPageProxy::viewIsBecomingVisible:
+2026-12-25 05:43:11.813 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 05:43:11.813 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13 Hostname#8d2a2d8e:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_child @0.009s
+2026-12-25 05:43:11.814 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:11.814 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:11.814 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4630 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.814 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4690 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.815 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4360 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.815 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:11.815 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:11.815 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4420 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.816 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:11.816 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13.1 Hostname#8d2a2d8e:443 initial path ((null))] event: path:start @0.013s
+2026-12-25 05:43:11.817 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:11.817 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13.1 Hostname#8d2a2d8e:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.013s, uuid: 6DE5C9B9-4BE9-46D7-9727-49D90F39CE62
+2026-12-25 05:43:11.817 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13.1 Hostname#8d2a2d8e:443 in_progress transform (satisfied (Path is satisfied), interface: en0)] event: transform:start @0.013s
+2026-12-25 05:43:11.818 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e44b0 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.819 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:11.819 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:11.820 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13.1.1 Hostname#8d2a2d8e:443 initial path ((null))] event: path:start @0.016s
+2026-12-25 05:43:11.820 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13.1.1 Hostname#8d2a2d8e:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.017s, uuid: 4FE11A9A-50AD-4C38-83A9-7802FF62F141
+2026-12-25 05:43:11.821 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4570 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.821 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:11.821 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:11.822 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e45d0 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.822 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:11.822 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:11.823 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4630 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.823 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:11.824 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Process] WebContent[32085] 0x104618008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:11.824 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e4690 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:11.824 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13.1.1 Hostname#8d2a2d8e:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.021s
+2026-12-25 05:43:11.825 Df Beatkeeper[31535:18eb7] [com.apple.CFNetwork:Default] Task <1DFBB8A5-AE51-43F5-ADF1-3C7FAB82541D>.<2> setting up Connection 13
+2026-12-25 05:43:11.825 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] nw_endpoint_resolver_update [C13.1.1 Hostname#8d2a2d8e:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#b643cb6a:443
+2026-12-25 05:43:11.825 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13.1.1 Hostname#8d2a2d8e:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.021s
+2026-12-25 05:43:11.826 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13.1.1.1 IPv4#b643cb6a:443 initial path ((null))] event: path:start @0.022s
+2026-12-25 05:43:11.826 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13.1.1.1 IPv4#b643cb6a:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.022s, uuid: 095155A0-48F9-46DB-89A9-F46E8D77E58A
+2026-12-25 05:43:11.826 Df Beatkeeper[31535:18eb7] [com.apple.network:quic] quic_conn_initialize_inner [C13.1.1.1:2] [-dcc1bb3b9562bbe2] created QUIC connection (spin bit enabled)
+2026-12-25 05:43:11.826 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C13.1.1.1 IPv4#b643cb6a:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.022s
+2026-12-25 05:43:11.827 Df Beatkeeper[31535:18eb7] [com.apple.network:quic] quic_crypto_new_flow [C13.1.1.1:2] [-dcc1bb3b9562bbe2] TLS stream is: [C14]
+2026-12-25 05:43:11.827 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C14 B7E56C96-0846-401F-9AB6-EBCAAA744315 IPv4#b643cb6a:443 quic-connection, url: https://pagead2.googleadservices.com/pagead/adview, tls, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{6DEDC042-05D0-44CB-B2A1-F8B29CC6F441}{(null)}{Y}{2}{0x0} (private), proc: 1D015A88-D7E3-348C-8B44-6C5279E93155, delegated upid: 0] start
+2026-12-25 05:43:11.827 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C14 IPv4#b643cb6a:443 initial socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:start @0.000s
+2026-12-25 05:43:11.827 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C14 IPv4#b643cb6a:443 waiting socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 095155A0-48F9-46DB-89A9-F46E8D77E58A
+2026-12-25 05:43:11.828 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C14 IPv4#b643cb6a:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.000s
+2026-12-25 05:43:11.828 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C14] reporting state preparing
+2026-12-25 05:43:11.828 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] nw_flow_connected [C14 IPv4#b643cb6a:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 05:43:11.828 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] [C14 IPv4#b643cb6a:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.000s
+2026-12-25 05:43:11.828 Df Beatkeeper[31535:18eb7] [com.apple.network:boringssl] boringssl_session_apply_protocol_options_for_transport_block_invoke_2(2367) [C14:1][0x134ffca60] TLS configured [server(0) min_version(0x0304) max_version(0x0304) name(redacted) tickets(false) false_start(false) enforce_ev(false) enforce_ats(false) ats_non_pfs_ciphersuite_allowed(false) cc_mode_enforced(false) ech(false) pqtls(true), pake(false) skip_ats_trust(false)]
+2026-12-25 05:43:11.828 Df Beatkeeper[31535:18eb7] [com.apple.network:boringssl] boringssl_context_info_handler(2806) [C14:1][0x134ffca60] Client handshake started
+2026-12-25 05:43:11.830 Df Beatkeeper[31535:18eb7] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS client enter_early_data
+2026-12-25 05:43:11.830 Df Beatkeeper[31535:18eb7] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS client read_server_hello
+2026-12-25 05:43:11.831 Df Beatkeeper[31535:18eb7] [com.apple.network:connection] nw_socket_handle_socket_event [C13.1.1.1:2] Socket received CONNECTED event
+2026-12-25 05:43:11.843 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client read_hello_retry_request
+2026-12-25 05:43:11.843 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client read_server_hello
+2026-12-25 05:43:11.845 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client read_encrypted_extensions
+2026-12-25 05:43:11.846 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] nw_endpoint_resolver_update [C13.1.1 Hostname#8d2a2d8e:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#2fa3350b:443
+2026-12-25 05:43:11.846 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C13.1.1 Hostname#8d2a2d8e:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.042s
+2026-12-25 05:43:11.846 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client read_certificate_request
+2026-12-25 05:43:11.849 Df Beatkeeper[31535:18eb7] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client read_server_certificate
+2026-12-25 05:43:11.849 Df Beatkeeper[31535:18eb7] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client read_server_certificate_verify
+2026-12-25 05:43:11.849 Df Beatkeeper[31535:18eb7] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async(2249) [C14:1][0x134ffca60] Performing external trust evaluation
+2026-12-25 05:43:11.849 A  Beatkeeper[31535:18eb7] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.849 A  Beatkeeper[31535:18eb7] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.849 A  Beatkeeper[31535:18eb7] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.849 Df Beatkeeper[31535:18eb7] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external(2234) [C14:1][0x134ffca60] Asyncing for external verify block
+2026-12-25 05:43:11.850 Df Beatkeeper[31535:18eb7] [com.apple.CFNetwork:Default] Connection 13: asked to evaluate TLS Trust
+2026-12-25 05:43:11.850 Df Beatkeeper[31535:18eb7] [com.apple.CFNetwork:Default] Task <1DFBB8A5-AE51-43F5-ADF1-3C7FAB82541D>.<2> auth completion disp=1 cred=0x0
+2026-12-25 05:43:11.850 Df Beatkeeper[31535:18eb7] [com.apple.securityd:trust] (Trust 0x13b88d200) No pending evals, starting
+2026-12-25 05:43:11.851 A  Beatkeeper[31535:18eb7] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 05:43:11.851 Df Beatkeeper[31535:18eb7] [com.apple.xpc:connection] [0x134ed7ac0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 05:43:11.852 Df Beatkeeper[31535:18eb7] [com.apple.securityd:trust] (Trust 0x13b88d200) Completed async eval kickoff
+2026-12-25 05:43:11.855 Df Beatkeeper[31535:18eb3] [com.apple.securityd:trust] (Trust 0x13b88d200) trustd returned 4
+2026-12-25 05:43:11.855 Df Beatkeeper[31535:18eb3] [com.apple.CFNetwork:Default] System Trust Evaluation yielded status(0)
+2026-12-25 05:43:11.855 Df Beatkeeper[31535:18eb3] [com.apple.securityd:trust] (Trust 0x13b88d140) No pending evals, starting
+2026-12-25 05:43:11.855 A  Beatkeeper[31535:18eb3] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 05:43:11.855 Df Beatkeeper[31535:18eb3] [com.apple.xpc:connection] [0x134ed6bc0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 05:43:11.855 Df Beatkeeper[31535:18eb3] [com.apple.securityd:trust] (Trust 0x13b88d140) Completed async eval kickoff
+2026-12-25 05:43:11.855 Df Beatkeeper[31535:18eb3] [com.apple.xpc:connection] [0x134ed7ac0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:11.857 Df Beatkeeper[31535:18eb8] [com.apple.securityd:trust] (Trust 0x13b88d140) trustd returned 4
+2026-12-25 05:43:11.857 Df Beatkeeper[31535:18eb8] [com.apple.CFNetwork:Default] Connection 13: TLS Trust result 0
+2026-12-25 05:43:11.857 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external_block_invoke_3(2148) [C14:1][0x134ffca60] Returning from external verify block with result: true
+2026-12-25 05:43:11.857 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_certificate_verify_callback(2430) [C14:1][0x134ffca60] Certificate verification result: OK
+2026-12-25 05:43:11.857 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client read_server_finished
+2026-12-25 05:43:11.857 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client send_end_of_early_data
+2026-12-25 05:43:11.857 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client send_client_encrypted_extensions
+2026-12-25 05:43:11.857 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client send_client_certificate
+2026-12-25 05:43:11.857 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client complete_second_flight
+2026-12-25 05:43:11.857 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.858 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.858 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.858 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.858 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.858 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.858 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS 1.3 client done
+2026-12-25 05:43:11.858 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS client finish_client_handshake
+2026-12-25 05:43:11.858 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C14:1][0x134ffca60] Client handshake state: TLS client done
+2026-12-25 05:43:11.858 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_info_handler(2812) [C14:1][0x134ffca60] Client handshake done
+2026-12-25 05:43:11.858 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.858 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.858 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.858 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C14:1][0x134ffca60] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(30ms) flight_time(16ms) rtt(13ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 05:43:11.858 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] nw_flow_connected [C14 IPv4#b643cb6a:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 05:43:11.858 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C14 IPv4#b643cb6a:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.031s
+2026-12-25 05:43:11.858 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C14] reporting state ready
+2026-12-25 05:43:11.858 Df Beatkeeper[31535:18eb8] [com.apple.xpc:connection] [0x134ed6bc0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:11.858 Df Beatkeeper[31535:18eb8] [com.apple.network:quic] quic_pmtud_restart [C13.1.1.1:2] [-fcc1bb3b9562bbe2] PMTUD enabled, max PMTU: 1500, header size: 28, current PMTU 1228
+2026-12-25 05:43:11.858 Df Beatkeeper[31535:18eb8] [com.apple.network:quic] quic_crypto_tls_ready_inner [C13.1.1.1:2] [-fcc1bb3b9562bbe2] QUIC connection established in 31.937 ms, RTT 12.575 ms
+2026-12-25 05:43:11.859 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] nw_flow_connected [C13.1.1.1 IPv4#b643cb6a:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 05:43:11.859 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C13.1.1.1 IPv4#b643cb6a:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.055s
+2026-12-25 05:43:11.859 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] nw_flow_connected [C13.1.1.1 IPv4#b643cb6a:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (CFNetworkConnection-2279704836)
+2026-12-25 05:43:11.859 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C13.1.1.1 IPv4#b643cb6a:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.055s
+2026-12-25 05:43:11.859 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C13.1.1 Hostname#8d2a2d8e:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.056s
+2026-12-25 05:43:11.859 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C13.1 Hostname#8d2a2d8e:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.056s
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] nw_flow_connected [C13 IPv4#b643cb6a:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C13 IPv4#b643cb6a:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.056s
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C13] reporting state ready
+2026-12-25 05:43:11.860 E  Beatkeeper[31535:18eb8] [com.apple.network:] nw_protocol_instance_set_output_handler Not calling remove_input_handler on 0x105bd1e00:socket
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:quic] quic_migration_path_event_block_invoke [C13.1.1.1:2] [-fcc1bb3b9562bbe2] path 667260dc715d42f7 over en0 received event established
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:quic] quic_migration_evaluate_primary [C13.1.1.1:2] [-fcc1bb3b9562bbe2] promoted path 0x138423480 over en0 to primary
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:] nw_protocol_instance_report_ready [C13.1.1.1:2] Calling notify with interface en0 for flow_registration 6D5E7E8A-1EFD-4F1B-A561-D9F080D4C64A
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C13.1.1.1 IPv4#b643cb6a:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.056s, uuid: 095155A0-48F9-46DB-89A9-F46E8D77E58A
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C13.1.1 Hostname#8d2a2d8e:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.056s, uuid: 4FE11A9A-50AD-4C38-83A9-7802FF62F141
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C13.1 Hostname#8d2a2d8e:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.056s, uuid: 6DE5C9B9-4BE9-46D7-9727-49D90F39CE62
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C13 IPv4#b643cb6a:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.056s, uuid: 6DE5C9B9-4BE9-46D7-9727-49D90F39CE62
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:quic] quic_stream_create_inbound [C13.1.1.1:2] [-fcc1bb3b9562bbe2] creating inbound stream 3
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:quic] quic_migration_evaluate [C13.1.1.1:2] [-fcc1bb3b9562bbe2] evaluating path migration
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:quic] quic_migration_evaluate_block_invoke [C13.1.1.1:2] [-fcc1bb3b9562bbe2] path 667260dc715d42f7 state validated (0), ifname en0, primary? 1, initial? 1, fallback? 0, preferred? 0 lossy? 0
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.network:quic] quic_migration_evaluate [C13.1.1.1:2] [-fcc1bb3b9562bbe2] current path is usable, no strong fallback or we are probing
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.CFNetwork:Default] Connection 13: connected successfully
+2026-12-25 05:43:11.860 E  Beatkeeper[31535:18eb8] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C13] Connection has no local endpoint
+2026-12-25 05:43:11.860 Df Beatkeeper[31535:18eb8] [com.apple.CFNetwork:Default] Connection 13: TLS handshake complete
+2026-12-25 05:43:11.861 E  Beatkeeper[31535:18eb8] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C13] Connection has no local endpoint
+2026-12-25 05:43:11.861 Df Beatkeeper[31535:18eb8] [com.apple.CFNetwork:Default] Connection 13: ready C(N) E(N)
+2026-12-25 05:43:11.861 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.861 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.861 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.861 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C14:1][0x134ffca60] Asyncing for session update block
+2026-12-25 05:43:11.861 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.861 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:11.861 A  Beatkeeper[31535:18eb8] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:11.861 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C14:1][0x134ffca60] Asyncing for session update block
+2026-12-25 05:43:11.861 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C14:1][0x134ffca60] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(30ms) flight_time(16ms) rtt(13ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 05:43:11.861 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] nw_flow_connected [C14 IPv4#b643cb6a:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 05:43:11.862 Df Beatkeeper[31535:18eb8] [com.apple.network:connection] [C13] event: client:connection_reused @0.058s
+2026-12-25 05:43:11.862 Df Beatkeeper[31535:18eb8] [com.apple.CFNetwork:Default] Task <1DFBB8A5-AE51-43F5-ADF1-3C7FAB82541D>.<2> now using Connection 13
+2026-12-25 05:43:11.863 Df Beatkeeper[31535:18eb8] [com.apple.cfnetwork:h3stream] 0x138421dd8 ID=0 Task <1DFBB8A5-AE51-43F5-ADF1-3C7FAB82541D>.<2> sent request, body N 0
+2026-12-25 05:43:11.863 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C14:1][0x134ffca60] Returning from session update block
+2026-12-25 05:43:11.863 Df Beatkeeper[31535:18eb8] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C14:1][0x134ffca60] Returning from session update block
+2026-12-25 05:43:11.891 Df Beatkeeper[31535:18eb3] [com.apple.network:quic] quic_stream_create_inbound [C13.1.1.1:2] [-fcc1bb3b9562bbe2] creating inbound stream 7 (out of order)
+2026-12-25 05:43:11.891 Df Beatkeeper[31535:18eb3] [com.apple.network:quic] quic_stream_create_inbound [C13.1.1.1:2] [-fcc1bb3b9562bbe2] creating inbound stream 11
+2026-12-25 05:43:11.892 Df Beatkeeper[31535:18eb3] [com.apple.cfnetwork:h3stream] 0x138421dd8 ID=0 Task <1DFBB8A5-AE51-43F5-ADF1-3C7FAB82541D>.<2> received response, status 200 content K
+2026-12-25 05:43:11.892 A  Beatkeeper[31535:18eb3] (Security) SecTrustEvaluateIfNecessary
+2026-12-25 05:43:11.892 Df Beatkeeper[31535:18eb3] [com.apple.xpc:connection] [0x134ed6bc0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 05:43:11.895 Df Beatkeeper[31535:18eb3] [com.apple.xpc:connection] [0x134ed6bc0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:11.895 Df Beatkeeper[31535:18eb3] [com.apple.CFNetwork:Default] Task <1DFBB8A5-AE51-43F5-ADF1-3C7FAB82541D>.<2> response ended
+2026-12-25 05:43:11.896 Df Beatkeeper[31535:18eb3] [com.apple.network:connection] [C13] event: client:connection_idle @0.092s
+2026-12-25 05:43:11.896 Df Beatkeeper[31535:18eb3] [com.apple.CFNetwork:Default] Task <1DFBB8A5-AE51-43F5-ADF1-3C7FAB82541D>.<2> done using Connection 13
+2026-12-25 05:43:11.896 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Summary] Task <1DFBB8A5-AE51-43F5-ADF1-3C7FAB82541D>.<2> summary for task success {transaction_duration_ms=97, response_status=200, connection=13, protocol="h3", domain_lookup_duration_ms=0, connect_duration_ms=34, secure_connection_duration_ms=31, private_relay=false, request_start_ms=63, request_duration_ms=0, response_start_ms=92, response_duration_ms=4, request_bytes=1409, request_throughput_kbps=41746, response_bytes=325, response_throughput_kbps=558, cache_hit=false}
+2026-12-25 05:43:11.896 Df Beatkeeper[31535:18eb4] [com.apple.CFNetwork:Default] Task <1DFBB8A5-AE51-43F5-ADF1-3C7FAB82541D>.<2> finished successfully
+2026-12-25 05:43:11.896 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 3
+2026-12-25 05:43:11.896 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Ending task with identifier 3 and description: <_UIBackgroundTaskInfo: 0x138465b00>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 1365 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x134eaf570>
+2026-12-25 05:43:11.896 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x134edb570> (used by background task with identifier 3: <_UIBackgroundTaskInfo: 0x138465b00>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 1365 (elapsed = 0))
+2026-12-25 05:43:11.896 Df Beatkeeper[31535:18e3c] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x134edb570> for task identifier: 3
+2026-12-25 05:43:11.924 Df Beatkeeper[31535:18eb2] [com.apple.runningboard:process] Starting death monitoring for handle [xpcservice<com.apple.WebKit.WebContent([app<com.anuragstpl.beatkeeper((null))>:31535])>{vt hash: 71395982}[uuid:11136DE4-574C-4373-BE29-2F2FCD17254E]{definition:com.apple.WebKit.WebContent[extension][client]}:32097]
+2026-12-25 05:43:11.933 Df Beatkeeper[31535:18eb2] [com.apple.extensionkit:launch] Created new process ExtensionProcess: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: 11136DE4-574C-4373-BE29-2F2FCD17254E]) pid: 32097.
+2026-12-25 05:43:11.933 Df Beatkeeper[31535:18eb3] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-25 05:43:11.934 Df Beatkeeper[31535:18e3c] [com.apple.xpc:connection] [0x134ed6bc0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 05:43:12.178 Df Beatkeeper[31535:18e3c] (WebKit) WebContent[32097] Installed launch log hook
+2026-12-25 05:43:12.178 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] 0x1110cd200 - [PID=32097] WebProcessProxy::didFinishLaunching:
+2026-12-25 05:43:12.179 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd290 - [PID=32097] ProcessThrottler::didConnectToProcess
+2026-12-25 05:43:12.179 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd290 - [PID=32097] ProcessThrottler::setThrottleState: Updating process assertion type to 3 (foregroundActivities=1, backgroundActivities=2)
+2026-12-25 05:43:12.179 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-25 05:43:12.179 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd200 - [PID=32097] WebProcessProxy::didChangeThrottleState: type=2
+2026-12-25 05:43:12.179 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd200 - [PID=32097] WebProcessProxy::didChangeThrottleState(Foreground) Taking foreground assertion for network process
+2026-12-25 05:43:12.179 Df Beatkeeper[31535:18eb3] [com.apple.WebKit:ProcessSuspension] 0x111168480 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Foreground Assertion' for process with PID=32097
+2026-12-25 05:43:12.179 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] 0x111140190 - NetworkProcessProxy::sendXPCEndpointToProcess(0x1110cd200) state = 1 has connection = 1 XPC endpoint message = 0x1059d4200
+2026-12-25 05:43:12.179 Df Beatkeeper[31535:18e3c] [com.apple.xpc:connection] WebContent[32097] [0x10589a910] invalidated after the last release of the connection object
+2026-12-25 05:43:12.180 Df Beatkeeper[31535:18eb3] [com.apple.WebKit:ProcessSuspension] 0x111168480 - ProcessAssertion() Successfully granted capability
+2026-12-25 05:43:12.181 Df Beatkeeper[31535:18e3c] [com.apple.xpc:connection] WebContent[32097] [0x105898960] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 05:43:12.185 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] WebContent[32097] getNetworkProcessConnection: Request connection for core identifier 7
+2026-12-25 05:43:12.185 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e40c0 - [PID=32097, throttler=0x1110cd290] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Process initialization'
+2026-12-25 05:43:12.185 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd290 - [PID=32097] ProcessThrottler::setThrottleState: Updating process assertion type to 1 (foregroundActivities=0, backgroundActivities=2)
+2026-12-25 05:43:12.185 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+2026-12-25 05:43:12.185 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd200 - [PID=32097] WebProcessProxy::didChangeThrottleState: type=1
+2026-12-25 05:43:12.185 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd200 - [PID=32097] WebProcessProxy::didChangeThrottleState(Background) Taking background assertion for network process
+2026-12-25 05:43:12.185 Df Beatkeeper[31535:18eb2] [com.apple.WebKit:ProcessSuspension] 0x111168540 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Background Assertion' for process with PID=32097
+2026-12-25 05:43:12.185 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x111140190 - NetworkProcessProxy::getNetworkProcessConnection: Taking a background assertion because web process pid 32097 (core identifier 7) is requesting a connection
+2026-12-25 05:43:12.185 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Loading] WebContent[32097] Received Launch Services database
+2026-12-25 05:43:12.186 Df Beatkeeper[31535:18eb2] [com.apple.WebKit:ProcessSuspension] 0x111168540 - ProcessAssertion() Successfully granted capability
+2026-12-25 05:43:12.191 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] WebContent[32097] 0x111060100 - [sessionID=1] WebProcess::initializeLogForwarding: Debug logging enabled: 0
+2026-12-25 05:43:12.191 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] WebContent[32097] WebProcess::platformInitializeWebProcess
+2026-12-25 05:43:12.193 Df Beatkeeper[31535:18e3c] [com.apple.xpc:connection] WebContent[32097] [0x1058a0200] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-25 05:43:12.193 Df Beatkeeper[31535:18e3c] [com.apple.xpc:connection] WebContent[32097] [0x1058a0200] Connection returned listener port: 0x3b03
+2026-12-25 05:43:12.193 Df Beatkeeper[31535:18e3c] [com.apple.xpc:connection] WebContent[32097] [0x1058a0340] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 05:43:12.193 Df Beatkeeper[31535:18e3c] [com.apple.xpc:connection] WebContent[32097] [0x112d10000] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x1058a0200.peer[32097].0x112d10000
+2026-12-25 05:43:12.204 Df Beatkeeper[31535:18e3c] [com.apple.Accessibility:AXSupportCommon] WebContent[32097] Application accessibility enabled: 0, (
+	0   libAccessibility.dylib              0x0000000192a7d6d4 _AXSApplicationAccessibilitySetEnabled + 80
+	1   WebKit                              0x000000018e85517c _ZN6WebKit10WebProcess28platformInitializeWebProcessERNS_28WebProcessCreationParametersE + 2196
+	2   WebKit                              0x000000018ea4ba0c _ZN6WebKit10WebProcess20initializeWebProcessEONS_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEE + 188
+	3   WebKit                              0x000000018e399bdc _ZN3IPC18handleMessageAsyncIN8Messages10WebProcess20InitializeWebProcessENS_10ConnectionEN6WebKit10WebProcessES6_FvONS5_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEEEEEvRT0_RNS_7DecoderEPT1_MT2_T3_ + 228
+	4   WebKit                              0x000000018ee1a098 _ZN3IPC10Connection15dispatchMessageEN3WTF9UniqueRefINS_7DecoderEEE + 620
+	5   WebKit                              0x000000018ee357e0 _Z<…>
+2026-12-25 05:43:12.204 Df Beatkeeper[31535:18e3c] [com.apple.Accessibility:AXSupportCommon] WebContent[32097] Stored App AX setting: 0
+2026-12-25 05:43:12.206 Df Beatkeeper[31535:18e3c] [com.apple.Accessibility:AXSupportCommon] WebContent[32097] AXS AccessibilityEnabled: (app ax: 0), ax settings: 0, cached: 0
+2026-12-25 05:43:12.207 Df Beatkeeper[31535:18eb2] [com.apple.xpc:connection] [0x134ed6bc0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:12.244 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd290 - [PID=32097] ProcessThrottler::sendPrepareToSuspendIPC: Sending PrepareToSuspend(1, isSuspensionImminent=0) IPC, remainingRunTime=0.000000s
+2026-12-25 05:43:12.244 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd200 - [PID=32097] WebProcessProxy::sendPrepareToSuspend: isSuspensionImminent=0
+2026-12-25 05:43:12.244 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(1895)::hideContentUntilPendingUpdate
+2026-12-25 05:43:12.245 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ProcessSuspension] WebContent[32097]: [sessionID=1] WebProcess::prepareToSuspend: isSuspensionImminent=0, remainingRunTime=0.001038s
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ProcessSuspension] WebContent[32097]: [sessionID=1] WebProcess::freezeAllLayerTrees: WebProcess is freezing all layer trees
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ProcessSuspension] WebContent[32097]: [webPageID=1893] WebPage::freezeLayerTree: Adding a reason to freeze layer tree (reason=4, new=4, old=0)
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ProcessSuspension] WebContent[32097]: [sessionID=1] WebProcess::destroyRenderingResources: took 0.03ms
+2026-12-25 05:43:12.246 E  Beatkeeper[31535:18eff] [com.apple.WebKit:ProcessSuspension] WebContent[32097] 0x111060100 - [sessionID=1] WebProcess::updateFreezerStatus: isFreezable=1, error=-1
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ProcessSuspension] WebContent[32097]: [sessionID=1] WebProcess::markAllLayersVolatile:
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Layers] WebContent[32097]: [webPageID=1893] WebPage::markLayersVolatile
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18eff] [com.apple.WebKit:Layers] WebContent[32097] 0x112dbc008 - [webPageID=1893] WebPage::markLayersVolatile: Succeeded in marking layers as volatile
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ProcessSuspension] WebContent[32097] 0x111060100 - [sessionID=1] WebProcess::markAllLayersVolatile: Successfuly marked layers as volatile for webPageID=1893
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ProcessSuspension] WebContent[32097]: [sessionID=1] WebProcess::prepareToSuspend: Process is ready to suspend
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd290 - [PID=32097] ProcessThrottler::processReadyToSuspend: Updating process assertion to allow suspension
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd290 - [PID=32097] ProcessThrottler::setThrottleState: Updating process assertion type to 0 (foregroundActivities=0, backgroundActivities=0)
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Suspended
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd290 - [PID=32097] ProcessThrottler::clearAssertion:
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18eb2] [com.apple.WebKit:ProcessSuspension] 0x111168600 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess NearSuspended Assertion' for process with PID=32097
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] 0x1110cd200 - [PID=32097] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, remotePageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-25 05:43:12.246 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd200 - [PID=32097] WebProcessProxy::didChangeThrottleState: type=0
+2026-12-25 05:43:12.247 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd200 - [PID=32097] WebProcessProxy::didChangeThrottleState(Suspended) Release all assertions for network process
+2026-12-25 05:43:12.247 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ProcessSuspension] WebContent[32097] 0x111060100 - [sessionID=1] WebProcess::releaseMemory: BEGIN
+2026-12-25 05:43:12.247 Df Beatkeeper[31535:18eb2] [com.apple.WebKit:ProcessSuspension] 0x111168600 - ProcessAssertion() Successfully granted capability
+2026-12-25 05:43:12.251 Df Beatkeeper[31535:18eff] [com.apple.WebKit:MemoryPressure] WebContent[32097] Memory pressure relief: Total: res = 12713984/11681792/-1032192, res+swap = 14408064/13375872/-1032192
+2026-12-25 05:43:12.251 Df Beatkeeper[31535:18eff] [com.apple.WebKit:ProcessSuspension] WebContent[32097] 0x111060100 - [sessionID=1] WebProcess::releaseMemory: END
+2026-12-25 05:43:12.251 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110cd290 - [PID=32097] ProcessThrottler::clearAssertion: Releasing near-suspended assertion
+2026-12-25 05:43:12.251 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x111168600 - ~ProcessAssertion: Releasing process assertion 'WebProcess NearSuspended Assertion' for process with PID=32097
+2026-12-25 05:43:12.251 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Suspended assertion for process with PID=0 was invalidated
+2026-12-25 05:43:12.712 Df Beatkeeper[31535:18eff] [com.apple.Accessibility:AXCommon] WebContent[32097] Read Per-App on Init: Smart invert = (null)
+2026-12-25 05:43:13.189 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x111168480 - ~ProcessAssertion: Releasing process assertion 'WebProcess Foreground Assertion' for process with PID=32097
+2026-12-25 05:43:13.189 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Foreground assertion for process with PID=0 was invalidated
+2026-12-25 05:43:13.251 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x111168540 - ~ProcessAssertion: Releasing process assertion 'WebProcess Background Assertion' for process with PID=32097
+2026-12-25 05:43:13.252 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Background assertion for process with PID=0 was invalidated
+2026-12-25 05:43:13.475 Df Beatkeeper[31535:18eb3] [com.apple.xpc:connection] [0x134ed7c00] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:13.476 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[31602] [0x104a04500] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:13.476 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32085] [0x104648000] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:13.476 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32066] [0x108e58500] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:14.391 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1111281c0 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 05:43:14.391 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 32085
+2026-12-25 05:43:14.391 Df Beatkeeper[31535:18e3c] [com.apple.WebKit:ProcessSuspension] 0x1110e41b0 - [PID=32085, throttler=0x1110cccd0] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 05:43:14.616 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[31602]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 22174272 bytes of memory after the page load.
+2026-12-25 05:43:15.598 Df Beatkeeper[31535:18eb8] [com.apple.xpc:connection] [0x134ed7c00] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:15.599 Df Beatkeeper[31535:18eb8] [com.apple.xpc:connection] [0x134ed7c00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:15.601 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32085] [0x104648000] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:15.601 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32085] [0x104648000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:15.602 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32066] [0x108e58500] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:15.602 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32066] [0x108e58500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:15.602 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[31602] [0x104a04500] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:15.602 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[31602] [0x104a04500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:17.935 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32066]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 85285632 bytes of memory after the page load.
+2026-12-25 05:43:19.615 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[31602]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.3% CPU after the page load.
+2026-12-25 05:43:21.389 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 39623232 bytes of memory after the page load.
+2026-12-25 05:43:22.938 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32066]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.0% CPU after the page load.
+2026-12-25 05:43:24.130 Df Beatkeeper[31535:18eb7] [com.apple.xpc:connection] [0x134ed7c00] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:24.135 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32085] [0x104648000] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:24.135 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[31602] [0x104a04500] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:24.135 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32066] [0x108e58500] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:26.132 Df Beatkeeper[31535:18eb7] [com.apple.xpc:connection] [0x134ed7c00] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:26.133 Df Beatkeeper[31535:18eb7] [com.apple.xpc:connection] [0x134ed7c00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:26.133 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[31602] [0x104a04500] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:26.133 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32085] [0x104648000] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:26.133 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32085] [0x104648000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:26.133 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[31602] [0x104a04500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:26.391 Df Beatkeeper[31535:18eff] [com.apple.WebKit:PerformanceLogging] WebContent[32085]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.1% CPU after the page load.
+2026-12-25 05:43:35.084 Df Beatkeeper[31535:192bd] [com.apple.xpc:connection] [0x134ed7c00] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:35.086 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[31602] [0x104a04500] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:35.087 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32085] [0x104648000] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:35.419 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[31602] [0x104a04500] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:35.419 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[31602] [0x104a04500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:35.419 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32085] [0x104648000] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:35.419 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32085] [0x104648000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:35.420 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32066] [0x108e58500] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:35.420 Df Beatkeeper[31535:18eff] [com.apple.xpc:connection] WebContent[32066] [0x108e58500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:35.420 Df Beatkeeper[31535:18eb5] [com.apple.xpc:connection] [0x134ed7c00] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:35.420 Df Beatkeeper[31535:18eb5] [com.apple.xpc:connection] [0x134ed7c00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
