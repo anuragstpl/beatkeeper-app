@@ -1,0 +1,400 @@
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a869b54 com.google.android.safetycenter.resources/10181} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{59beafd com.android.internal.display.cutout.emulation.waterfall/10043} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{1aa53f2 com.android.internal.systemui.navbar.transparent/10034} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a45aa43 com.google.android.connectivity.resources/10175} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c5c18c0 com.android.providers.contacts.auto_generated_rro_product__/10026} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{74139f9 com.google.android.feedback/10164} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{605bd3e com.google.android.printservice.recommendation/10111} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c0ea79f com.google.android.apps.photos/10140} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d4a00ec com.google.android.documentsui/10099} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{7527cb5 com.android.systemui.emulation.pixel_3a_xl/10018} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{91c6f4a com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8401ebb com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c4c3fd8 com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{fb2f31 com.google.mainline.telemetry/10151} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{43a3616 com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{447eb97 com.android.providers.partnerbookmarks/10101} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a318184 com.android.wallpaper.livepicker/10090} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ca28d6d com.android.providers.telephony.auto_generated_rro_product__/10062} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{79b9da2 com.android.phone.auto_generated_rro_vendor__/10078} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{495aa33 com.google.mainline.adservices/10136} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{40731f0 com.android.imsserviceentitlement/10117} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{7e79369 com.google.android.healthconnect.controller/10170} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8b9f1ee com.android.internal.emulation.pixel_2_xl/10016} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{af6b68f com.android.internal.emulation.pixel_3_xl/10057} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8457d1c com.android.internal.emulation.pixel_4_xl/10050} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{15cfd25 com.android.internal.emulation.pixel_fold/10003} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{9573efa com.android.bookmarkprovider/10113} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{eb22cab com.google.android.overlay.pixelconfigcommon/10011} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2bb4f08 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10047} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{40546a1 com.android.systemui.emulation.pixel_3a/10010} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{34a50c6 com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a64e887 com.android.systemui.emulation.pixel_6a/10042} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{b3a53b4 com.android.systemui.emulation.pixel_7a/10025} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{b99a760 com.google.android.settings.intelligence/10118} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2d81bb5 com.google.android.projection.gearhead/10123} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{e8eabdd com.google.android.uwb.resources/10177} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{25a66fd com.android.cts.ctsshim/10191} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{50ab352 com.google.android.wifi.resources/10178} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{b9d8623 com.google.android.wifi.dialog/10179} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{302f720 com.google.android.apps.wallpaper/10161} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{24f28d9 com.google.android.odad/10122} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{afcb29e com.android.settings.auto_generated_rro_product__/10036} BLOCKED
+12-25 02:20:28.923   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{38617f com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+12-25 02:20:28.924   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2c3c96c com.google.android.apps.youtube.music/10156} BLOCKED
+12-25 02:20:28.924   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cf0654c com.android.bluetoothmidiservice/10108} BLOCKED
+12-25 02:20:28.924   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{6007995 com.android.storagemanager.auto_generated_rro_product__/10023} BLOCKED
+12-25 02:20:28.924   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{17d5aaa com.google.android.cellbroadcastreceiver/10173} BLOCKED
+12-25 02:20:28.924   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d7b969b com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-25 02:20:28.924   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c648a38 android.auto_generated_rro_product__/10066} BLOCKED
+12-25 02:20:28.924   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{83c1a11 com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-25 02:20:28.924   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{bae7776 com.google.android.inputmethod.latin/10144} BLOCKED
+12-25 02:20:28.924   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cf30177 android.auto_generated_rro_vendor__/10075} BLOCKED
+12-25 02:20:28.924   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{6f411e4 com.google.android.apps.restore/10119} BLOCKED
+12-25 02:20:29.016   537   800 D ConnectivityService: requestNetwork for uid/pid:10192/4722 activeRequest: null callbackRequest: 117 [NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 02:20:29.026   537   806 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.026   537   806 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.026   537   806 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.026   537   806 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.078   537  2501 D ConnectivityService: requestNetwork for uid/pid:10192/4722 activeRequest: null callbackRequest: 119 [NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 02:20:29.079   537   806 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.079   537   806 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.079   537   806 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.079   537   806 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.120  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 02:20:29.120  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 02:20:29.329  4722  4969 D ProfileInstaller: Installing profile for com.anuragstpl.beatkeeper
+12-25 02:20:29.436  4722  4965 W ziparchive: Unable to open '/data/user/0/com.anuragstpl.beatkeeper/cache/1743000482668.dm': No such file or directory
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{65691f6 com.android.cts.priv.ctsshim/10190} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{24519d8 com.google.android.youtube/10139} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d9949f7 com.android.internal.display.cutout.emulation.corner/10022} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ad7f064 com.android.internal.display.cutout.emulation.double/10048} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cd34b5d com.google.android.googlequicksearchbox/10132} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a8802cd com.google.android.onetimeinitializer/10125} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{451d782 com.google.android.ext.shared/10100} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{70e8e93 com.android.internal.systemui.navbar.gestural_wide_back/10004} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{955aed0 com.android.virtualmachine.res/10174} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{99efec9 com.google.android.federatedcompute/10187} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2c9e9ce com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{88980ef com.android.carrierconfig.auto_generated_rro_vendor__/10080} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{faee7fc com.android.systemui.emulation.pixel_3_xl/10033} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{10fbe85 com.android.systemui.emulation.pixel_4_xl/10059} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f9ed4da com.android.systemui.emulation.pixel_fold/10006} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{6173d0b com.android.simappdialog.auto_generated_rro_product__/10027} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{e0087e8 com.android.htmlviewer/10115} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{512be01 com.google.android.health.connect.backuprestore/10171} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{4a564a6 com.android.systemui.auto_generated_rro_product__/10028} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d7a9ee7 com.google.android.soundpicker/10137} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{74a3a94 com.google.android.marvin.talkbackoverlay/10079} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{aec393d com.google.android.configupdater/10129} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2332532 com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{bc84283 com.android.internal.emulation.pixel_6_pro/10017} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cda6c00 com.android.internal.emulation.pixel_7_pro/10014} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{de82c39 com.android.internal.emulation.pixel_8_pro/10058} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{66a627e com.android.internal.emulation.pixel_3a/10053} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c283df com.android.internal.emulation.pixel_4a/10008} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{47a482c com.android.internal.emulation.pixel_6a/10020} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{81652f5 com.android.internal.emulation.pixel_7a/10030} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d46288a com.google.android.overlay.googlewebview/10049} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{bf57efb com.google.android.hotspot2.osulogin/10180} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{559bb18 com.android.simappdialog/10112} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ac62971 com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{5664356 com.android.internal.display.cutout.emulation.tall/10065} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f930fd7 com.android.internal.systemui.navbar.threebutton/10068} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ddb9cd2 com.android.camera2/10145} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{7bb70c4 com.android.systemui.auto_generated_rro_vendor__/10076} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2c2ebad com.google.android.deskclock/10152} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{59b3ee2 com.android.internal.systemui.navbar.twobutton/10031} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8d6692e com.google.android.as/10124} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cb5f1a3 com.google.android.gm/10142} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{360d530 com.android.internal.systemui.navbar.gestural_extra_wide_back/10045} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{44f95a9 com.android.systemui.emulation.pixel_3/10012} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f32672e com.android.systemui.emulation.pixel_4/10041} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f7a22cf com.android.systemui.emulation.pixel_5/10072} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8b6145c com.android.systemui.emulation.pixel_6/10074} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ae2e365 com.android.systemui.emulation.pixel_7/10071} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{901c83a com.android.systemui.emulation.pixel_8/10070} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{7a01ceb com.android.nfc.auto_generated_rro_product__/10024} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{be1a48 com.android.printspooler/10102} BLOCKED
+12-25 02:20:29.446   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8a350e1 com.android.emergency.auto_generated_rro_product__/10038} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f342e06 com.google.android.connectivity.resources.goldfish.overlay/10077} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{de19cc7 com.android.dreams.basic/10107} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{fbe92f4 com.google.android.networkstack.tethering.emulator/10019} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{3d52492 com.android.providers.settings.auto_generated_rro_product__/10013} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{dd13e63 com.google.android.as.oss/10121} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{6abea60 com.android.traceur.auto_generated_rro_product__/10015} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{29bca0 com.google.android.devicelockcontroller/10189} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{edc3b19 com.android.internal.emulation.pixel_3/10046} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c1cf7de com.android.internal.emulation.pixel_4/10060} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f8f5dbf com.android.internal.emulation.pixel_5/10009} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f554c8c com.android.internal.emulation.pixel_6/10035} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{4ec6fd5 com.android.internal.emulation.pixel_7/10067} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{67cb3ea com.android.internal.emulation.pixel_8/10039} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2e616db com.google.android.captiveportallogin/10114} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f50a578 com.android.musicfx/10088} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a927d0c com.google.android.apps.maps/10153} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a913451 com.google.android.modulemetadata/10146} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{56a24b6 com.google.android.markup/10135} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2545b7 com.android.providers.settings.auto_generated_rro_vendor__/10081} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cfe4059 com.google.android.rkpdapp/10172} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a5c0131 com.google.android.contacts/10155} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{da6a124 com.android.server.telecom.auto_generated_rro_product__/10029} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ae3c48d com.google.android.overlay.googleconfig/10055} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{aebd642 com.android.bips.auto_generated_rro_product__/10032} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{abe8653 com.google.android.apps.customization.pixel/10143} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{73eab90 com.google.android.tag/10083} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f551c89 com.google.android.overlay.permissioncontroller/10002} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{9566ccb com.google.android.partnersetup/10126} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ef45ca8 com.google.android.apps.wallpaper.nexus/10141} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{436d3c1 com.google.android.apps.nexuslauncher/10169} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8232766 com.google.android.nearby.halfsheet/10176} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{bdd0aa7 com.android.theme.font.notoserifsource/10069} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a869b54 com.google.android.safetycenter.resources/10181} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{59beafd com.android.internal.display.cutout.emulation.waterfall/10043} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{1aa53f2 com.android.internal.systemui.navbar.transparent/10034} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a45aa43 com.google.android.connectivity.resources/10175} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c5c18c0 com.android.providers.contacts.auto_generated_rro_product__/10026} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{74139f9 com.google.android.feedback/10164} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{605bd3e com.google.android.printservice.recommendation/10111} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c0ea79f com.google.android.apps.photos/10140} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d4a00ec com.google.android.documentsui/10099} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{7527cb5 com.android.systemui.emulation.pixel_3a_xl/10018} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{91c6f4a com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8401ebb com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+12-25 02:20:29.447  4722  4965 D zzawv   : File /data/user/0/com.anuragstpl.beatkeeper/cache/1743000482668.dex not found. No need for deletion
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c4c3fd8 com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{fb2f31 com.google.mainline.telemetry/10151} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{43a3616 com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{447eb97 com.android.providers.partnerbookmarks/10101} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a318184 com.android.wallpaper.livepicker/10090} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ca28d6d com.android.providers.telephony.auto_generated_rro_product__/10062} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{79b9da2 com.android.phone.auto_generated_rro_vendor__/10078} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{495aa33 com.google.mainline.adservices/10136} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{40731f0 com.android.imsserviceentitlement/10117} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{7e79369 com.google.android.healthconnect.controller/10170} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8b9f1ee com.android.internal.emulation.pixel_2_xl/10016} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{af6b68f com.android.internal.emulation.pixel_3_xl/10057} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8457d1c com.android.internal.emulation.pixel_4_xl/10050} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{15cfd25 com.android.internal.emulation.pixel_fold/10003} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{9573efa com.android.bookmarkprovider/10113} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{eb22cab com.google.android.overlay.pixelconfigcommon/10011} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2bb4f08 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10047} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{40546a1 com.android.systemui.emulation.pixel_3a/10010} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{34a50c6 com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a64e887 com.android.systemui.emulation.pixel_6a/10042} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{b3a53b4 com.android.systemui.emulation.pixel_7a/10025} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{b99a760 com.google.android.settings.intelligence/10118} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2d81bb5 com.google.android.projection.gearhead/10123} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{e8eabdd com.google.android.uwb.resources/10177} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{25a66fd com.android.cts.ctsshim/10191} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{50ab352 com.google.android.wifi.resources/10178} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{b9d8623 com.google.android.wifi.dialog/10179} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{302f720 com.google.android.apps.wallpaper/10161} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{24f28d9 com.google.android.odad/10122} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{afcb29e com.android.settings.auto_generated_rro_product__/10036} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{38617f com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2c3c96c com.google.android.apps.youtube.music/10156} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cf0654c com.android.bluetoothmidiservice/10108} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{6007995 com.android.storagemanager.auto_generated_rro_product__/10023} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{17d5aaa com.google.android.cellbroadcastreceiver/10173} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d7b969b com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c648a38 android.auto_generated_rro_product__/10066} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{83c1a11 com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-25 02:20:29.447   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{bae7776 com.google.android.inputmethod.latin/10144} BLOCKED
+12-25 02:20:29.448   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cf30177 android.auto_generated_rro_vendor__/10075} BLOCKED
+12-25 02:20:29.448   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{6f411e4 com.google.android.apps.restore/10119} BLOCKED
+12-25 02:20:29.480   537  2501 D ConnectivityService: requestNetwork for uid/pid:10192/4722 activeRequest: null callbackRequest: 121 [NetworkRequest [ REQUEST id=122, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 02:20:29.482   537   806 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=122, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.482   537   806 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=122, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.482   537   806 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=122, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.482   537   806 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=122, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.556   537  2501 D ConnectivityService: requestNetwork for uid/pid:10192/4722 activeRequest: null callbackRequest: 125 [NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 02:20:29.566   537   806 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.566   537   806 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.568   537   806 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.568   537   806 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.beatkeeper UnderlyingNetworks: Null] ]
+12-25 02:20:29.675   537  2215 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a927d0c com.google.android.apps.maps/10153} BLOCKED
+12-25 02:20:29.695  4722  5031 W ziparchive: Unable to open '/data/user/0/com.anuragstpl.beatkeeper/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.dm': No such file or directory
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{65691f6 com.android.cts.priv.ctsshim/10190} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{24519d8 com.google.android.youtube/10139} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d9949f7 com.android.internal.display.cutout.emulation.corner/10022} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ad7f064 com.android.internal.display.cutout.emulation.double/10048} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cd34b5d com.google.android.googlequicksearchbox/10132} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a8802cd com.google.android.onetimeinitializer/10125} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{451d782 com.google.android.ext.shared/10100} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{70e8e93 com.android.internal.systemui.navbar.gestural_wide_back/10004} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{955aed0 com.android.virtualmachine.res/10174} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{99efec9 com.google.android.federatedcompute/10187} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2c9e9ce com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{88980ef com.android.carrierconfig.auto_generated_rro_vendor__/10080} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{faee7fc com.android.systemui.emulation.pixel_3_xl/10033} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{10fbe85 com.android.systemui.emulation.pixel_4_xl/10059} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f9ed4da com.android.systemui.emulation.pixel_fold/10006} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{6173d0b com.android.simappdialog.auto_generated_rro_product__/10027} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{e0087e8 com.android.htmlviewer/10115} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{512be01 com.google.android.health.connect.backuprestore/10171} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{4a564a6 com.android.systemui.auto_generated_rro_product__/10028} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d7a9ee7 com.google.android.soundpicker/10137} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{74a3a94 com.google.android.marvin.talkbackoverlay/10079} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{aec393d com.google.android.configupdater/10129} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2332532 com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{bc84283 com.android.internal.emulation.pixel_6_pro/10017} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cda6c00 com.android.internal.emulation.pixel_7_pro/10014} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{de82c39 com.android.internal.emulation.pixel_8_pro/10058} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{66a627e com.android.internal.emulation.pixel_3a/10053} BLOCKED
+12-25 02:20:29.697   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c283df com.android.internal.emulation.pixel_4a/10008} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{47a482c com.android.internal.emulation.pixel_6a/10020} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{81652f5 com.android.internal.emulation.pixel_7a/10030} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d46288a com.google.android.overlay.googlewebview/10049} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{bf57efb com.google.android.hotspot2.osulogin/10180} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{559bb18 com.android.simappdialog/10112} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ac62971 com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{5664356 com.android.internal.display.cutout.emulation.tall/10065} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f930fd7 com.android.internal.systemui.navbar.threebutton/10068} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ddb9cd2 com.android.camera2/10145} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{7bb70c4 com.android.systemui.auto_generated_rro_vendor__/10076} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2c2ebad com.google.android.deskclock/10152} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{59b3ee2 com.android.internal.systemui.navbar.twobutton/10031} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8d6692e com.google.android.as/10124} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cb5f1a3 com.google.android.gm/10142} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{360d530 com.android.internal.systemui.navbar.gestural_extra_wide_back/10045} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{44f95a9 com.android.systemui.emulation.pixel_3/10012} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f32672e com.android.systemui.emulation.pixel_4/10041} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f7a22cf com.android.systemui.emulation.pixel_5/10072} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8b6145c com.android.systemui.emulation.pixel_6/10074} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ae2e365 com.android.systemui.emulation.pixel_7/10071} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{901c83a com.android.systemui.emulation.pixel_8/10070} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{7a01ceb com.android.nfc.auto_generated_rro_product__/10024} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{be1a48 com.android.printspooler/10102} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8a350e1 com.android.emergency.auto_generated_rro_product__/10038} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f342e06 com.google.android.connectivity.resources.goldfish.overlay/10077} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{de19cc7 com.android.dreams.basic/10107} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{fbe92f4 com.google.android.networkstack.tethering.emulator/10019} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{3d52492 com.android.providers.settings.auto_generated_rro_product__/10013} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{dd13e63 com.google.android.as.oss/10121} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{6abea60 com.android.traceur.auto_generated_rro_product__/10015} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{29bca0 com.google.android.devicelockcontroller/10189} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{edc3b19 com.android.internal.emulation.pixel_3/10046} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c1cf7de com.android.internal.emulation.pixel_4/10060} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f8f5dbf com.android.internal.emulation.pixel_5/10009} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f554c8c com.android.internal.emulation.pixel_6/10035} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{4ec6fd5 com.android.internal.emulation.pixel_7/10067} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{67cb3ea com.android.internal.emulation.pixel_8/10039} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2e616db com.google.android.captiveportallogin/10114} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f50a578 com.android.musicfx/10088} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a927d0c com.google.android.apps.maps/10153} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a913451 com.google.android.modulemetadata/10146} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{56a24b6 com.google.android.markup/10135} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2545b7 com.android.providers.settings.auto_generated_rro_vendor__/10081} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cfe4059 com.google.android.rkpdapp/10172} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a5c0131 com.google.android.contacts/10155} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{da6a124 com.android.server.telecom.auto_generated_rro_product__/10029} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ae3c48d com.google.android.overlay.googleconfig/10055} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{aebd642 com.android.bips.auto_generated_rro_product__/10032} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{abe8653 com.google.android.apps.customization.pixel/10143} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{73eab90 com.google.android.tag/10083} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f551c89 com.google.android.overlay.permissioncontroller/10002} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{9566ccb com.google.android.partnersetup/10126} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ef45ca8 com.google.android.apps.wallpaper.nexus/10141} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{436d3c1 com.google.android.apps.nexuslauncher/10169} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8232766 com.google.android.nearby.halfsheet/10176} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{bdd0aa7 com.android.theme.font.notoserifsource/10069} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a869b54 com.google.android.safetycenter.resources/10181} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{59beafd com.android.internal.display.cutout.emulation.waterfall/10043} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{1aa53f2 com.android.internal.systemui.navbar.transparent/10034} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a45aa43 com.google.android.connectivity.resources/10175} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c5c18c0 com.android.providers.contacts.auto_generated_rro_product__/10026} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{74139f9 com.google.android.feedback/10164} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{605bd3e com.google.android.printservice.recommendation/10111} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c0ea79f com.google.android.apps.photos/10140} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d4a00ec com.google.android.documentsui/10099} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{7527cb5 com.android.systemui.emulation.pixel_3a_xl/10018} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{91c6f4a com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8401ebb com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c4c3fd8 com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{fb2f31 com.google.mainline.telemetry/10151} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{43a3616 com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{447eb97 com.android.providers.partnerbookmarks/10101} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a318184 com.android.wallpaper.livepicker/10090} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{ca28d6d com.android.providers.telephony.auto_generated_rro_product__/10062} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{79b9da2 com.android.phone.auto_generated_rro_vendor__/10078} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{495aa33 com.google.mainline.adservices/10136} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{40731f0 com.android.imsserviceentitlement/10117} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{7e79369 com.google.android.healthconnect.controller/10170} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8b9f1ee com.android.internal.emulation.pixel_2_xl/10016} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{af6b68f com.android.internal.emulation.pixel_3_xl/10057} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8457d1c com.android.internal.emulation.pixel_4_xl/10050} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{15cfd25 com.android.internal.emulation.pixel_fold/10003} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{9573efa com.android.bookmarkprovider/10113} BLOCKED
+12-25 02:20:29.698   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{eb22cab com.google.android.overlay.pixelconfigcommon/10011} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2bb4f08 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10047} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{40546a1 com.android.systemui.emulation.pixel_3a/10010} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{34a50c6 com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{a64e887 com.android.systemui.emulation.pixel_6a/10042} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{b3a53b4 com.android.systemui.emulation.pixel_7a/10025} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{b99a760 com.google.android.settings.intelligence/10118} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2d81bb5 com.google.android.projection.gearhead/10123} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{e8eabdd com.google.android.uwb.resources/10177} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{25a66fd com.android.cts.ctsshim/10191} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{50ab352 com.google.android.wifi.resources/10178} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{b9d8623 com.google.android.wifi.dialog/10179} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{302f720 com.google.android.apps.wallpaper/10161} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{24f28d9 com.google.android.odad/10122} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{afcb29e com.android.settings.auto_generated_rro_product__/10036} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{38617f com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{2c3c96c com.google.android.apps.youtube.music/10156} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cf0654c com.android.bluetoothmidiservice/10108} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{6007995 com.android.storagemanager.auto_generated_rro_product__/10023} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{17d5aaa com.google.android.cellbroadcastreceiver/10173} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d7b969b com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{c648a38 android.auto_generated_rro_product__/10066} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{83c1a11 com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{bae7776 com.google.android.inputmethod.latin/10144} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{cf30177 android.auto_generated_rro_vendor__/10075} BLOCKED
+12-25 02:20:29.699   537  1058 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{6f411e4 com.google.android.apps.restore/10119} BLOCKED
+12-25 02:20:29.768  4722  5045 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.beatkeeper.  Requires 243734000 but found 231818047
+12-25 02:20:29.873  4722  4722 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-25 02:20:29.874  4722  4747 I RustStdoutStderr: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-25 02:20:29.875  4722  4722 W pool-9-thread-6: type=1400 audit(0.0:38): avc:  granted  { execute } for  path="/data/data/com.anuragstpl.beatkeeper/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.jar" dev="dm-40" ino=328781 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c192,c256,c512,c768 tclass=file app=com.anuragstpl.beatkeeper
+12-25 02:20:30.159  4722  4722 I chromium: [INFO:CONSOLE(1116)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1116)
+12-25 02:20:30.159  4722  4747 I RustStdoutStderr: [INFO:CONSOLE(1116)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1116)
+12-25 02:20:31.676  4382  5111 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@89b6735
+12-25 02:20:34.428  4722  4722 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-25 02:20:34.428  4722  4747 I RustStdoutStderr: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-25 02:20:35.019  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 02:20:35.019  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 02:20:35.019  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 02:20:35.095  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 02:20:35.096  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 02:20:35.096  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inTextureCoords
+12-25 02:20:35.603  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 02:20:35.603  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 02:20:35.603  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 02:20:35.775  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 02:20:35.775  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 02:20:35.775  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 02:20:35.817  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name a_vertex
+12-25 02:20:35.870  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 02:20:35.870  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 02:20:35.949  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 02:20:35.949  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 02:20:36.043  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 02:20:36.043  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 02:20:36.098  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 02:20:36.098  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 02:20:36.138   537   593 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{46d4673 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-25 02:20:36.138   537   593 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{8d6692e com.google.android.as/10124} BLOCKED
+12-25 02:20:36.138   537   593 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{df03930 com.google.android.contacts/10155} BLOCKED
+12-25 02:20:36.173  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 02:20:36.173  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 02:20:36.173  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 02:20:36.338  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 02:20:36.338  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 02:20:36.338  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 02:20:36.407  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 02:20:36.407  4722  4747 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 02:20:40.445  1635  1635 I SuperDelight: SuperDelightManager.getDelightMetadataUriAndVersion():1011 getDelightMetadataUriAndVersion(): Phenotype : 2023020919 : https://www.gstatic.com/android/keyboard/dictionarypack/Omei-normal/metadata.json
+12-25 02:20:40.497  1635  1715 I SuperDelight: SuperDelightManager.getDelightMetadataUriAndVersion():1011 getDelightMetadataUriAndVersion(): Phenotype : 2023020919 : https://www.gstatic.com/android/keyboard/dictionarypack/Omei-normal/metadata.json
+12-25 02:20:44.294   537  2501 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f9657cd com.google.android.settings.intelligence/10118} BLOCKED
+12-25 02:20:46.273   537   593 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{f7d01ed com.google.android.as/10124} BLOCKED
+12-25 02:20:52.971   537   593 I AppsFilter: interaction: PackageSetting{d8c20bb com.anuragstpl.beatkeeper/10192} -> PackageSetting{d3b7a71 com.google.android.contacts/10155} BLOCKED
