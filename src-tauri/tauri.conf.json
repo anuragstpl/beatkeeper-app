@@ -40,7 +40,8 @@
       "minSdkVersion": 26
     },
     "iOS": {
-      "minimumSystemVersion": "15.0"
+      "minimumSystemVersion": "15.0",
+      "developmentTeam": "TWNT2B8W54"
     }
   }
 }
